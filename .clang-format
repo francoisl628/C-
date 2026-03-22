@@ -1,0 +1,11 @@
+---
+BasedOnStyle: LLVM
+IncludeBlocks: Regroup
+IndentWidth: 4
+KeepEmptyLinesAtTheStartOfBlocks: false
+Language: Cpp
+MaxEmptyLinesToKeep: 1
+NamespaceIndentation: All
+SpaceBeforeParens: ControlStatements
+
+...

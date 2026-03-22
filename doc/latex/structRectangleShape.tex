@@ -1,0 +1,89 @@
+\hypertarget{structRectangleShape}{}\doxysection{Rectangle\+Shape Struct Reference}
+\label{structRectangleShape}\index{RectangleShape@{RectangleShape}}
+
+
+Component for representing a rectangular shape with fill and outline colors. Inherits from the \mbox{\hyperlink{classIComponent}{IComponent}} interface.  
+
+
+
+
+{\ttfamily \#include $<$Components.\+hpp$>$}
+
+Inheritance diagram for Rectangle\+Shape\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{structRectangleShape}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{structRectangleShape_ae0b76f15a708f0896fd0cfaa46620af9}\label{structRectangleShape_ae0b76f15a708f0896fd0cfaa46620af9}} 
+\mbox{\hyperlink{structRectangleShape_ae0b76f15a708f0896fd0cfaa46620af9}{Rectangle\+Shape}} ()=default
+\begin{DoxyCompactList}\small\item\em Default constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structRectangleShape_abd3bcc84c062fb796d28bddb76e184d7}{Rectangle\+Shape}} (const sf\+::\+Color \&fill, const sf\+::\+Color \&outline, float outline\+Thickness)
+\begin{DoxyCompactList}\small\item\em Constructor initializing \mbox{\hyperlink{structRectangleShape}{Rectangle\+Shape}} with specific fill, outline, and outline thickness. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{structRectangleShape_a9f3683cca50abd67bb42a798ecd5af9a}{get\+Type}} () const override
+\begin{DoxyCompactList}\small\item\em Overridden method from \mbox{\hyperlink{classIComponent}{IComponent}} to get the component type. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{structRectangleShape_ada15f6a977d28cad3b11dddcdd6ea5e8}\label{structRectangleShape_ada15f6a977d28cad3b11dddcdd6ea5e8}} 
+sf\+::\+Color {\bfseries fill}
+\item 
+\mbox{\Hypertarget{structRectangleShape_a0db82d4b4d28d3882dd521ec0e837334}\label{structRectangleShape_a0db82d4b4d28d3882dd521ec0e837334}} 
+sf\+::\+Color {\bfseries outline}
+\item 
+\mbox{\Hypertarget{structRectangleShape_a3f31ecbe803bdac31c07696d91342b7c}\label{structRectangleShape_a3f31ecbe803bdac31c07696d91342b7c}} 
+float {\bfseries outline\+Thickness}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Component for representing a rectangular shape with fill and outline colors. Inherits from the \mbox{\hyperlink{classIComponent}{IComponent}} interface. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{structRectangleShape_abd3bcc84c062fb796d28bddb76e184d7}\label{structRectangleShape_abd3bcc84c062fb796d28bddb76e184d7}} 
+\index{RectangleShape@{RectangleShape}!RectangleShape@{RectangleShape}}
+\index{RectangleShape@{RectangleShape}!RectangleShape@{RectangleShape}}
+\doxysubsubsection{\texorpdfstring{RectangleShape()}{RectangleShape()}}
+{\footnotesize\ttfamily Rectangle\+Shape\+::\+Rectangle\+Shape (\begin{DoxyParamCaption}\item[{const sf\+::\+Color \&}]{fill,  }\item[{const sf\+::\+Color \&}]{outline,  }\item[{float}]{outline\+Thickness }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor initializing \mbox{\hyperlink{structRectangleShape}{Rectangle\+Shape}} with specific fill, outline, and outline thickness. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em fill} & The fill color of the rectangle. \\
+\hline
+{\em outline} & The outline color of the rectangle. \\
+\hline
+{\em outline\+Thickness} & The thickness of the outline. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{structRectangleShape_a9f3683cca50abd67bb42a798ecd5af9a}\label{structRectangleShape_a9f3683cca50abd67bb42a798ecd5af9a}} 
+\index{RectangleShape@{RectangleShape}!getType@{getType}}
+\index{getType@{getType}!RectangleShape@{RectangleShape}}
+\doxysubsubsection{\texorpdfstring{getType()}{getType()}}
+{\footnotesize\ttfamily std\+::string Rectangle\+Shape\+::get\+Type (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Overridden method from \mbox{\hyperlink{classIComponent}{IComponent}} to get the component type. 
+
+\begin{DoxyReturn}{Returns}
+String representing the \mbox{\hyperlink{structRectangleShape}{Rectangle\+Shape}} component. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classIComponent_a524fa90a77b7a61b2aff989c2bbe9621}{IComponent}}.
+
+
+
+The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+ECSManager/Components.\+hpp\end{DoxyCompactItemize}

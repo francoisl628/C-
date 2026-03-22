@@ -1,0 +1,62 @@
+\hypertarget{structNetwork}{}\doxysection{Network Struct Reference}
+\label{structNetwork}\index{Network@{Network}}
+
+
+Component representing network state and ID. Inherits from the \mbox{\hyperlink{classIComponent}{IComponent}} interface.  
+
+
+
+
+{\ttfamily \#include $<$Components.\+hpp$>$}
+
+Inheritance diagram for Network\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{structNetwork}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{structNetwork_a3cc2fb4f8fa4d507077e8da85ce5a1c8}\label{structNetwork_a3cc2fb4f8fa4d507077e8da85ce5a1c8}} 
+\mbox{\hyperlink{structNetwork_a3cc2fb4f8fa4d507077e8da85ce5a1c8}{Network}} ()
+\begin{DoxyCompactList}\small\item\em Constructor for \mbox{\hyperlink{structNetwork}{Network}} component. Generates a unique ID for network identification. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{structNetwork_a1b54d69ec677d9254268697630e22db9}{get\+Type}} () const override
+\begin{DoxyCompactList}\small\item\em Overridden method from \mbox{\hyperlink{classIComponent}{IComponent}} to get the component type. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{structNetwork_ab7ce30094e84761c3dd825f59b1ba8ce}\label{structNetwork_ab7ce30094e84761c3dd825f59b1ba8ce}} 
+Network\+State {\bfseries state} = Network\+State\+::to\+Create
+\item 
+\mbox{\Hypertarget{structNetwork_a863e78f1da9a452c9d903ac660f880e4}\label{structNetwork_a863e78f1da9a452c9d903ac660f880e4}} 
+std\+::uint64\+\_\+t {\bfseries id}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Component representing network state and ID. Inherits from the \mbox{\hyperlink{classIComponent}{IComponent}} interface. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{structNetwork_a1b54d69ec677d9254268697630e22db9}\label{structNetwork_a1b54d69ec677d9254268697630e22db9}} 
+\index{Network@{Network}!getType@{getType}}
+\index{getType@{getType}!Network@{Network}}
+\doxysubsubsection{\texorpdfstring{getType()}{getType()}}
+{\footnotesize\ttfamily std\+::string Network\+::get\+Type (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Overridden method from \mbox{\hyperlink{classIComponent}{IComponent}} to get the component type. 
+
+\begin{DoxyReturn}{Returns}
+String representing the \mbox{\hyperlink{structNetwork}{Network}} component. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classIComponent_a524fa90a77b7a61b2aff989c2bbe9621}{IComponent}}.
+
+
+
+The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+ECSManager/Components.\+hpp\end{DoxyCompactItemize}

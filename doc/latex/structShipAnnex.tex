@@ -1,0 +1,82 @@
+\hypertarget{structShipAnnex}{}\doxysection{Ship\+Annex Struct Reference}
+\label{structShipAnnex}\index{ShipAnnex@{ShipAnnex}}
+
+
+Component representing additional properties for a ship entity. Inherits from the \mbox{\hyperlink{classIComponent}{IComponent}} interface.  
+
+
+
+
+{\ttfamily \#include $<$Components.\+hpp$>$}
+
+Inheritance diagram for Ship\+Annex\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{structShipAnnex}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{structShipAnnex_a9650fa194310b4ae62fd0e8db323941b}\label{structShipAnnex_a9650fa194310b4ae62fd0e8db323941b}} 
+\mbox{\hyperlink{structShipAnnex_a9650fa194310b4ae62fd0e8db323941b}{Ship\+Annex}} ()=default
+\begin{DoxyCompactList}\small\item\em Default constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structShipAnnex_a5899ea52d58081d20207ce3f8331f98f}{Ship\+Annex}} (float time\+Between\+Bullet\+Shot)
+\begin{DoxyCompactList}\small\item\em Constructor to set the time interval between bullet shots. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{structShipAnnex_aa3ff9536a7edd0e17b6d23cff84b7334}{get\+Type}} () const override
+\begin{DoxyCompactList}\small\item\em Overridden method from \mbox{\hyperlink{classIComponent}{IComponent}} to get the component type. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{structShipAnnex_a772809cdf13142313c23c8f91fe7b06f}\label{structShipAnnex_a772809cdf13142313c23c8f91fe7b06f}} 
+float {\bfseries delta\+Last\+Bullet\+Shot}
+\item 
+\mbox{\Hypertarget{structShipAnnex_af51e331e87dce765fd477d1395df77da}\label{structShipAnnex_af51e331e87dce765fd477d1395df77da}} 
+float {\bfseries time\+Between\+Bullet\+Shot}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Component representing additional properties for a ship entity. Inherits from the \mbox{\hyperlink{classIComponent}{IComponent}} interface. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{structShipAnnex_a5899ea52d58081d20207ce3f8331f98f}\label{structShipAnnex_a5899ea52d58081d20207ce3f8331f98f}} 
+\index{ShipAnnex@{ShipAnnex}!ShipAnnex@{ShipAnnex}}
+\index{ShipAnnex@{ShipAnnex}!ShipAnnex@{ShipAnnex}}
+\doxysubsubsection{\texorpdfstring{ShipAnnex()}{ShipAnnex()}}
+{\footnotesize\ttfamily Ship\+Annex\+::\+Ship\+Annex (\begin{DoxyParamCaption}\item[{float}]{time\+Between\+Bullet\+Shot }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor to set the time interval between bullet shots. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em time\+Between\+Bullet\+Shot} & The time interval between consecutive bullet shots. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{structShipAnnex_aa3ff9536a7edd0e17b6d23cff84b7334}\label{structShipAnnex_aa3ff9536a7edd0e17b6d23cff84b7334}} 
+\index{ShipAnnex@{ShipAnnex}!getType@{getType}}
+\index{getType@{getType}!ShipAnnex@{ShipAnnex}}
+\doxysubsubsection{\texorpdfstring{getType()}{getType()}}
+{\footnotesize\ttfamily std\+::string Ship\+Annex\+::get\+Type (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Overridden method from \mbox{\hyperlink{classIComponent}{IComponent}} to get the component type. 
+
+\begin{DoxyReturn}{Returns}
+String representing the \mbox{\hyperlink{structShipAnnex}{Ship\+Annex}} component. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classIComponent_a524fa90a77b7a61b2aff989c2bbe9621}{IComponent}}.
+
+
+
+The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+ECSManager/Components.\+hpp\end{DoxyCompactItemize}

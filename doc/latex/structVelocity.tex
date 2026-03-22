@@ -1,0 +1,84 @@
+\hypertarget{structVelocity}{}\doxysection{Velocity Struct Reference}
+\label{structVelocity}\index{Velocity@{Velocity}}
+
+
+Component for storing the velocity of an entity in the game world. Inherits from the \mbox{\hyperlink{classIComponent}{IComponent}} interface.  
+
+
+
+
+{\ttfamily \#include $<$Components.\+hpp$>$}
+
+Inheritance diagram for Velocity\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{structVelocity}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{structVelocity_af033df6105223afed67994ee602a7534}\label{structVelocity_af033df6105223afed67994ee602a7534}} 
+\mbox{\hyperlink{structVelocity_af033df6105223afed67994ee602a7534}{Velocity}} ()=default
+\begin{DoxyCompactList}\small\item\em Default constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structVelocity_ae5d55973f781fa565706328398129adf}{Velocity}} (float dx, float dy)
+\begin{DoxyCompactList}\small\item\em Constructor initializing \mbox{\hyperlink{structVelocity}{Velocity}} with specific x and y directional velocities. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{structVelocity_a3b8edc52d0b2e467c592ba676f5fec18}{get\+Type}} () const override
+\begin{DoxyCompactList}\small\item\em Overridden method from \mbox{\hyperlink{classIComponent}{IComponent}} to get the component type. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{structVelocity_a7cf621cfbb810258088f61829fd8b790}\label{structVelocity_a7cf621cfbb810258088f61829fd8b790}} 
+float {\bfseries dx}
+\item 
+\mbox{\Hypertarget{structVelocity_a4ffa5e1f7a3fa06d188049f1ebc5814b}\label{structVelocity_a4ffa5e1f7a3fa06d188049f1ebc5814b}} 
+float {\bfseries dy}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Component for storing the velocity of an entity in the game world. Inherits from the \mbox{\hyperlink{classIComponent}{IComponent}} interface. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{structVelocity_ae5d55973f781fa565706328398129adf}\label{structVelocity_ae5d55973f781fa565706328398129adf}} 
+\index{Velocity@{Velocity}!Velocity@{Velocity}}
+\index{Velocity@{Velocity}!Velocity@{Velocity}}
+\doxysubsubsection{\texorpdfstring{Velocity()}{Velocity()}}
+{\footnotesize\ttfamily Velocity\+::\+Velocity (\begin{DoxyParamCaption}\item[{float}]{dx,  }\item[{float}]{dy }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor initializing \mbox{\hyperlink{structVelocity}{Velocity}} with specific x and y directional velocities. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em dx} & The x-\/direction velocity. \\
+\hline
+{\em dy} & The y-\/direction velocity. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{structVelocity_a3b8edc52d0b2e467c592ba676f5fec18}\label{structVelocity_a3b8edc52d0b2e467c592ba676f5fec18}} 
+\index{Velocity@{Velocity}!getType@{getType}}
+\index{getType@{getType}!Velocity@{Velocity}}
+\doxysubsubsection{\texorpdfstring{getType()}{getType()}}
+{\footnotesize\ttfamily std\+::string Velocity\+::get\+Type (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Overridden method from \mbox{\hyperlink{classIComponent}{IComponent}} to get the component type. 
+
+\begin{DoxyReturn}{Returns}
+String representing the \mbox{\hyperlink{structVelocity}{Velocity}} component. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classIComponent_a524fa90a77b7a61b2aff989c2bbe9621}{IComponent}}.
+
+
+
+The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+ECSManager/Components.\+hpp\end{DoxyCompactItemize}

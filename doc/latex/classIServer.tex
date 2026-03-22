@@ -1,0 +1,69 @@
+\hypertarget{classIServer}{}\doxysection{IServer Class Reference}
+\label{classIServer}\index{IServer@{IServer}}
+Inheritance diagram for IServer\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{classIServer}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classIServer_ad553672f6c9716ac4c88cfcc9301f1ef}\label{classIServer_ad553672f6c9716ac4c88cfcc9301f1ef}} 
+virtual void \mbox{\hyperlink{classIServer_ad553672f6c9716ac4c88cfcc9301f1ef}{start}} ()=0
+\begin{DoxyCompactList}\small\item\em Start the server with the initialisation of the required ressources, and the listening for connections. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classIServer_a4832d63db1592f0f0d35e48dc0cb0f72}\label{classIServer_a4832d63db1592f0f0d35e48dc0cb0f72}} 
+virtual void \mbox{\hyperlink{classIServer_a4832d63db1592f0f0d35e48dc0cb0f72}{stop}} ()=0
+\begin{DoxyCompactList}\small\item\em Stop the server, destroy all the ressources used by the server and stop the threads. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{classIServer_a6ff4b0736865c935909370d6a190b0e6}{send}} (const std\+::string \&message, const asio\+::ip\+::udp\+::endpoint \&destination)=0
+\begin{DoxyCompactList}\small\item\em Send a message to a specific client using UDP. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{classIServer_a5ac92c46a68c980117b14ede5010982c}{set\+Packet\+Handler}} (std\+::function$<$ void(const std\+::string \&, const asio\+::ip\+::udp\+::endpoint \&)$>$ handler)=0
+\begin{DoxyCompactList}\small\item\em Set a callback function for each packet receive, this way the server can handle correctly the data. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classIServer_a6ff4b0736865c935909370d6a190b0e6}\label{classIServer_a6ff4b0736865c935909370d6a190b0e6}} 
+\index{IServer@{IServer}!send@{send}}
+\index{send@{send}!IServer@{IServer}}
+\doxysubsubsection{\texorpdfstring{send()}{send()}}
+{\footnotesize\ttfamily virtual void IServer\+::send (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{message,  }\item[{const asio\+::ip\+::udp\+::endpoint \&}]{destination }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Send a message to a specific client using UDP. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em message} & The message to be send, must be in binary format \\
+\hline
+{\em destination} & The client who will receive the specified message \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \mbox{\hyperlink{classServer_af2eed9ecddfdb71bffc38fc73ec29228}{Server}}.
+
+\mbox{\Hypertarget{classIServer_a5ac92c46a68c980117b14ede5010982c}\label{classIServer_a5ac92c46a68c980117b14ede5010982c}} 
+\index{IServer@{IServer}!setPacketHandler@{setPacketHandler}}
+\index{setPacketHandler@{setPacketHandler}!IServer@{IServer}}
+\doxysubsubsection{\texorpdfstring{setPacketHandler()}{setPacketHandler()}}
+{\footnotesize\ttfamily virtual void IServer\+::set\+Packet\+Handler (\begin{DoxyParamCaption}\item[{std\+::function$<$ void(const std\+::string \&, const asio\+::ip\+::udp\+::endpoint \&)$>$}]{handler }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Set a callback function for each packet receive, this way the server can handle correctly the data. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em handler} & The function to be call \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \mbox{\hyperlink{classServer_a276398e378924bca5d667fac9d273054}{Server}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/include/\+Server/Interface\+Server.\+hpp\end{DoxyCompactItemize}

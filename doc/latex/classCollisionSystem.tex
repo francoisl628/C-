@@ -1,0 +1,63 @@
+\hypertarget{classCollisionSystem}{}\doxysection{Collision\+System Class Reference}
+\label{classCollisionSystem}\index{CollisionSystem@{CollisionSystem}}
+
+
+Manages collision detection and resolution between entities. The {\ttfamily \mbox{\hyperlink{classCollisionSystem}{Collision\+System}}} class is responsible for detecting and resolving collisions between different entities in the game world. It ensures that entities interact with each other correctly based on their collision properties.  
+
+
+
+
+{\ttfamily \#include $<$Systems.\+hpp$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classCollisionSystem_a6c0ea8c041ba19d6e40597ad56f2fcc6}\label{classCollisionSystem_a6c0ea8c041ba19d6e40597ad56f2fcc6}} 
+\mbox{\hyperlink{classCollisionSystem_a6c0ea8c041ba19d6e40597ad56f2fcc6}{Collision\+System}} ()=default
+\begin{DoxyCompactList}\small\item\em Constructs a {\ttfamily \mbox{\hyperlink{classCollisionSystem}{Collision\+System}}}. The constructor initializes the {\ttfamily \mbox{\hyperlink{classCollisionSystem}{Collision\+System}}} instance. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classCollisionSystem_add81151815a1cdee5d4057fa3127b8e0}{initialize}} (\mbox{\hyperlink{classECSManager}{ECSManager}} \&manager)
+\begin{DoxyCompactList}\small\item\em Initializes the collision system. This function is called to set up any initial conditions or configurations for collision detection. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classCollisionSystem_ae1372930968ef5315850aee53e28fad6}{update}} (\mbox{\hyperlink{classECSManager}{ECSManager}} \&manager)
+\begin{DoxyCompactList}\small\item\em Updates collision detection and resolution. This function is called to continuously check for collisions between entities and resolve them if necessary to maintain gameplay consistency. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Manages collision detection and resolution between entities. The {\ttfamily \mbox{\hyperlink{classCollisionSystem}{Collision\+System}}} class is responsible for detecting and resolving collisions between different entities in the game world. It ensures that entities interact with each other correctly based on their collision properties. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classCollisionSystem_add81151815a1cdee5d4057fa3127b8e0}\label{classCollisionSystem_add81151815a1cdee5d4057fa3127b8e0}} 
+\index{CollisionSystem@{CollisionSystem}!initialize@{initialize}}
+\index{initialize@{initialize}!CollisionSystem@{CollisionSystem}}
+\doxysubsubsection{\texorpdfstring{initialize()}{initialize()}}
+{\footnotesize\ttfamily void Collision\+System\+::initialize (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classECSManager}{ECSManager}} \&}]{manager }\end{DoxyParamCaption})}
+
+
+
+Initializes the collision system. This function is called to set up any initial conditions or configurations for collision detection. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em manager} & Reference to the ECS manager controlling the game entities. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classCollisionSystem_ae1372930968ef5315850aee53e28fad6}\label{classCollisionSystem_ae1372930968ef5315850aee53e28fad6}} 
+\index{CollisionSystem@{CollisionSystem}!update@{update}}
+\index{update@{update}!CollisionSystem@{CollisionSystem}}
+\doxysubsubsection{\texorpdfstring{update()}{update()}}
+{\footnotesize\ttfamily void Collision\+System\+::update (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classECSManager}{ECSManager}} \&}]{manager }\end{DoxyParamCaption})}
+
+
+
+Updates collision detection and resolution. This function is called to continuously check for collisions between entities and resolve them if necessary to maintain gameplay consistency. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em manager} & Reference to the ECS manager controlling the game entities. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+ECSManager/Systems.\+hpp\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+ECSManager/Systems.\+cpp\end{DoxyCompactItemize}

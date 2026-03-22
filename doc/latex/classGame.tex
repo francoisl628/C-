@@ -1,0 +1,125 @@
+\hypertarget{classGame}{}\doxysection{Game Class Reference}
+\label{classGame}\index{Game@{Game}}
+
+
+Class representing the game logic and state management.  
+
+
+
+
+{\ttfamily \#include $<$Game.\+hpp$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classGame_afa90867cdcac3cc0bc8120b7046cd643}{Game}} (\mbox{\hyperlink{classECSManager}{ECSManager}} \&manager)
+\begin{DoxyCompactList}\small\item\em Constructs the game with a reference to an \mbox{\hyperlink{classECSManager}{ECSManager}}. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classGame_a3d09cd0b68ef69107d36360ca903e023}\label{classGame_a3d09cd0b68ef69107d36360ca903e023}} 
+\mbox{\hyperlink{classGame_a3d09cd0b68ef69107d36360ca903e023}{$\sim$\+Game}} ()=default
+\begin{DoxyCompactList}\small\item\em Default destructor. \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{classGame_a9138e18ef8bdc8489a26fbbd6107f330}{get\+Delta\+Time}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves the current delta time. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classGame_a86887a648428db53fc46777dfee8bfb0}{set\+Delta\+Time}} (float new\+Delta\+Time)
+\begin{DoxyCompactList}\small\item\em Sets a new delta time and updates relevant components. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classGame_a26c907a4947d49399c439f13ace7369d}\label{classGame_a26c907a4947d49399c439f13ace7369d}} 
+void \mbox{\hyperlink{classGame_a26c907a4947d49399c439f13ace7369d}{clear\+Events}} ()
+\begin{DoxyCompactList}\small\item\em Clears all stored SFML events. \end{DoxyCompactList}\item 
+std\+::vector$<$ sf\+::\+Event $>$ \mbox{\hyperlink{classGame_a6b98f84c52e77b5eecd6295f81940346}{get\+Events}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves the current list of SFML events. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classGame_a2d58fa463895bf5c06d135c670f4e333}{set\+Events}} (sf\+::\+Event \&new\+Events)
+\begin{DoxyCompactList}\small\item\em Stores new SFML events and updates relevant components. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classGame_a3716559fc488135ade91d692d23c2c06}\label{classGame_a3716559fc488135ade91d692d23c2c06}} 
+void \mbox{\hyperlink{classGame_a3716559fc488135ade91d692d23c2c06}{load\+Scene\+Game}} ()
+\begin{DoxyCompactList}\small\item\em Loads the initial game scene, setting up resources and entities. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classGame_adda863dded0d9828af6fc6966f15602d}\label{classGame_adda863dded0d9828af6fc6966f15602d}} 
+\mbox{\hyperlink{classECSManager}{ECSManager}} \& {\bfseries manager}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Class representing the game logic and state management. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classGame_afa90867cdcac3cc0bc8120b7046cd643}\label{classGame_afa90867cdcac3cc0bc8120b7046cd643}} 
+\index{Game@{Game}!Game@{Game}}
+\index{Game@{Game}!Game@{Game}}
+\doxysubsubsection{\texorpdfstring{Game()}{Game()}}
+{\footnotesize\ttfamily Game\+::\+Game (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classECSManager}{ECSManager}} \&}]{manager }\end{DoxyParamCaption})}
+
+
+
+Constructs the game with a reference to an \mbox{\hyperlink{classECSManager}{ECSManager}}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em manager} & Reference to the \mbox{\hyperlink{classECSManager}{ECSManager}} which manages entities and components. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classGame_a9138e18ef8bdc8489a26fbbd6107f330}\label{classGame_a9138e18ef8bdc8489a26fbbd6107f330}} 
+\index{Game@{Game}!getDeltaTime@{getDeltaTime}}
+\index{getDeltaTime@{getDeltaTime}!Game@{Game}}
+\doxysubsubsection{\texorpdfstring{getDeltaTime()}{getDeltaTime()}}
+{\footnotesize\ttfamily float Game\+::get\+Delta\+Time (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Retrieves the current delta time. 
+
+\begin{DoxyReturn}{Returns}
+Current delta time as a float. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classGame_a6b98f84c52e77b5eecd6295f81940346}\label{classGame_a6b98f84c52e77b5eecd6295f81940346}} 
+\index{Game@{Game}!getEvents@{getEvents}}
+\index{getEvents@{getEvents}!Game@{Game}}
+\doxysubsubsection{\texorpdfstring{getEvents()}{getEvents()}}
+{\footnotesize\ttfamily std\+::vector$<$ sf\+::\+Event $>$ Game\+::get\+Events (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Retrieves the current list of SFML events. 
+
+\begin{DoxyReturn}{Returns}
+A vector of sf\+::\+Event. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classGame_a86887a648428db53fc46777dfee8bfb0}\label{classGame_a86887a648428db53fc46777dfee8bfb0}} 
+\index{Game@{Game}!setDeltaTime@{setDeltaTime}}
+\index{setDeltaTime@{setDeltaTime}!Game@{Game}}
+\doxysubsubsection{\texorpdfstring{setDeltaTime()}{setDeltaTime()}}
+{\footnotesize\ttfamily void Game\+::set\+Delta\+Time (\begin{DoxyParamCaption}\item[{float}]{new\+Delta\+Time }\end{DoxyParamCaption})}
+
+
+
+Sets a new delta time and updates relevant components. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em new\+Delta\+Time} & New delta time to set. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classGame_a2d58fa463895bf5c06d135c670f4e333}\label{classGame_a2d58fa463895bf5c06d135c670f4e333}} 
+\index{Game@{Game}!setEvents@{setEvents}}
+\index{setEvents@{setEvents}!Game@{Game}}
+\doxysubsubsection{\texorpdfstring{setEvents()}{setEvents()}}
+{\footnotesize\ttfamily void Game\+::set\+Events (\begin{DoxyParamCaption}\item[{sf\+::\+Event \&}]{new\+Events }\end{DoxyParamCaption})}
+
+
+
+Stores new SFML events and updates relevant components. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em new\+Events} & New SFML event to store. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+RType\+Client/Game.\+hpp\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+RType\+Client/Game.\+cpp\end{DoxyCompactItemize}

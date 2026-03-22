@@ -1,0 +1,486 @@
+\hypertarget{classUDPClient}{}\doxysection{UDPClient Class Reference}
+\label{classUDPClient}\index{UDPClient@{UDPClient}}
+Inheritance diagram for UDPClient\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{classUDPClient}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classUDPClient_a8e66a3b64581f3040cd78f8379ddca9c}\label{classUDPClient_a8e66a3b64581f3040cd78f8379ddca9c}} 
+\mbox{\hyperlink{classUDPClient_a8e66a3b64581f3040cd78f8379ddca9c}{UDPClient}} ()
+\begin{DoxyCompactList}\small\item\em Create a default udp client with port 54000 and address 127.\+0.\+0.\+1. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classUDPClient_a2b1309eecf28b13aa3e349e28858fe23}{UDPClient}} (unsigned short port, const std\+::string server\+\_\+address)
+\begin{DoxyCompactList}\small\item\em Given the parameter it configure the class for the server. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classUDPClient_a34f070027c8fa69813efcf9100d7e35d}\label{classUDPClient_a34f070027c8fa69813efcf9100d7e35d}} 
+\mbox{\hyperlink{classUDPClient_a34f070027c8fa69813efcf9100d7e35d}{$\sim$\+UDPClient}} ()
+\begin{DoxyCompactList}\small\item\em Deconnect from the server. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classUDPClient_a58c81a7c2d154c1b9077898d260e7d77}\label{classUDPClient_a58c81a7c2d154c1b9077898d260e7d77}} 
+void \mbox{\hyperlink{classUDPClient_a58c81a7c2d154c1b9077898d260e7d77}{run}} ()
+\begin{DoxyCompactList}\small\item\em It run the necessary method to connect to the server and listen for packet. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classUDPClient_aea261a77987290bb82ddaf97d4a6509b}\label{classUDPClient_aea261a77987290bb82ddaf97d4a6509b}} 
+void {\bfseries set\+Network\+Listener} (\mbox{\hyperlink{classINetworkListener}{INetwork\+Listener}} $\ast$listener)
+\item 
+\mbox{\Hypertarget{classUDPClient_aac2ecbe2ce5e96e721ed6f5e1fe9e4ac}\label{classUDPClient_aac2ecbe2ce5e96e721ed6f5e1fe9e4ac}} 
+void \mbox{\hyperlink{classUDPClient_aac2ecbe2ce5e96e721ed6f5e1fe9e4ac}{start\+Listening}} ()
+\begin{DoxyCompactList}\small\item\em Launch the thread to listen for the server update of the game. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classUDPClient_a4200fe618f5d9a301d3a5d2fc0b35353}{connect\+To\+Server}} ()
+\begin{DoxyCompactList}\small\item\em Try connecting to the server. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classUDPClient_aa212b700a90d10964d82870ffa70a190}\label{classUDPClient_aa212b700a90d10964d82870ffa70a190}} 
+void \mbox{\hyperlink{classUDPClient_aa212b700a90d10964d82870ffa70a190}{disconnect\+From\+Server}} ()
+\begin{DoxyCompactList}\small\item\em Send a packet to disconnect to the server. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classUDPClient_ab11afbea065caf81ee661837c164348b}\label{classUDPClient_ab11afbea065caf81ee661837c164348b}} 
+void \mbox{\hyperlink{classUDPClient_ab11afbea065caf81ee661837c164348b}{listen\+For\+Updates}} ()
+\begin{DoxyCompactList}\small\item\em Principal loop launch in separate thread to listen for updates. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classUDPClient_acfe201d94f91a32f1e7ca686abe471fe}{send}} (sf\+::\+Packet \&packet) override
+\begin{DoxyCompactList}\small\item\em Send data to the server in binary. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classUDPClient_a2d84efb206ea819d12b819444f239bdb}{generate\+Client\+ID}} ()
+\begin{DoxyCompactList}\small\item\em Generate a client\+ID. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classUDPClient_afdde2e84d916856b5e3825f1328c1054}{process\+Received\+Packet}} (sf\+::\+Packet \&packet)
+\begin{DoxyCompactList}\small\item\em It process and handle the given packet. \end{DoxyCompactList}\item 
+sf\+::\+Packet \mbox{\hyperlink{classUDPClient_a3176c7c210aa59a865fde5414bd7efd5}{create\+Connection\+Packet}} ()
+\begin{DoxyCompactList}\small\item\em Create a packet containing the informations to create connection with the correct format. \end{DoxyCompactList}\item 
+sf\+::\+Packet \mbox{\hyperlink{classUDPClient_ad49f807b8c7a1c5a8093ca7a96f9bf1b}{create\+Disconnection\+Packet}} ()
+\begin{DoxyCompactList}\small\item\em Create a packet containing the informations to create disconnection with the correct format. \end{DoxyCompactList}\item 
+sf\+::\+Packet \mbox{\hyperlink{classUDPClient_a9a847fe1ee9b81b62e979e62a94acc26}{create\+Player\+Packet}} (int x, int y, std\+::uint64\+\_\+t id) override
+\begin{DoxyCompactList}\small\item\em Create a player packet based on the given parameter. \end{DoxyCompactList}\item 
+sf\+::\+Packet \mbox{\hyperlink{classUDPClient_a6634d54dbf803d40f8fb4647fe09b755}{create\+Missile\+Packet}} (int x, int y) override
+\begin{DoxyCompactList}\small\item\em Create a missile packet based on the given parameter. \end{DoxyCompactList}\item 
+sf\+::\+Packet \mbox{\hyperlink{classUDPClient_ae076ad7cc0628d3e55183d7c236f398b}{create\+Enemy\+Packet}} (int x, int y, int health) override
+\begin{DoxyCompactList}\small\item\em Create an enemy packet based on the given parameter. \end{DoxyCompactList}\item 
+sf\+::\+Packet \mbox{\hyperlink{classUDPClient_ac1f34f38afe6bfeeacdd42cbc052ef49}{update\+Player\+Packet}} (int x, int y, int health) override
+\begin{DoxyCompactList}\small\item\em Creates a packet with updated player data. \end{DoxyCompactList}\item 
+sf\+::\+Packet \mbox{\hyperlink{classUDPClient_ad6001e98fce3e67bac9ed2038c914b37}{update\+Missile\+Packet}} (int x, int y) override
+\begin{DoxyCompactList}\small\item\em Creates a packet with updated missile data. \end{DoxyCompactList}\item 
+sf\+::\+Packet \mbox{\hyperlink{classUDPClient_a0d41030a896af599a2452cea9f53401d}{update\+Enemy\+Packet}} (int x, int y, int health) override
+\begin{DoxyCompactList}\small\item\em Creates a packet with updated enemy data. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classUDPClient_aeb62ffb3a51325dffc4a0009e35623ba}{handle\+Player\+Packet}} (sf\+::\+Packet packet) override
+\begin{DoxyCompactList}\small\item\em The goal is to recreate or change a player from the received packet. The packet contain the data of a player. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classUDPClient_ab13445961d3ef6f44e574aae746c630e}{handle\+Missile\+Packet}} (sf\+::\+Packet packet) override
+\begin{DoxyCompactList}\small\item\em The goal is to recreate or change a missile from the received packet. The packet contain the data of a missile. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classUDPClient_a3b1b676b14b142eb643b37794086e35d}{handle\+Enemy\+Packet}} (sf\+::\+Packet packet) override
+\begin{DoxyCompactList}\small\item\em The goal is to recreate or change an enemy from the received packet. The packet contain the data of an enemy. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classUDPClient_a9152c18cf2913d8dd245cac139b3dcee}{handle\+Update\+Player}} (sf\+::\+Packet packet) override
+\begin{DoxyCompactList}\small\item\em Handles updates for the player entity, based on received packet data. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classUDPClient_a95b033857f7052f1e8c118e7e3dd27b8}{handle\+Update\+Missile}} (sf\+::\+Packet packet) override
+\begin{DoxyCompactList}\small\item\em Handles updates for the missile entity, based on received packet data. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classUDPClient_a4dd8b9f18d513af28da5e421a2156cd6}{handle\+Update\+Enemy}} (sf\+::\+Packet packet) override
+\begin{DoxyCompactList}\small\item\em Handles updates for the enemy entity, based on received packet data. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classUDPClient_a39882316d8f55a804e57f02edb4a5bf3}{handle\+Connection\+Response}} (sf\+::\+Packet \&packet)
+\begin{DoxyCompactList}\small\item\em This is the method call when we received a packet from the server about connection, It tell us if the connection succeed and if we are the host or not. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classUDPClient_ad64cd72b3aee3dce2f5d7b53de4ffded}\label{classUDPClient_ad64cd72b3aee3dce2f5d7b53de4ffded}} 
+void \mbox{\hyperlink{classUDPClient_ad64cd72b3aee3dce2f5d7b53de4ffded}{become\+Host}} ()
+\begin{DoxyCompactList}\small\item\em This is the method called when we received a packet that give us the host role, it allow us to create enemy packet. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classUDPClient_a2b1309eecf28b13aa3e349e28858fe23}\label{classUDPClient_a2b1309eecf28b13aa3e349e28858fe23}} 
+\index{UDPClient@{UDPClient}!UDPClient@{UDPClient}}
+\index{UDPClient@{UDPClient}!UDPClient@{UDPClient}}
+\doxysubsubsection{\texorpdfstring{UDPClient()}{UDPClient()}}
+{\footnotesize\ttfamily UDPClient\+::\+UDPClient (\begin{DoxyParamCaption}\item[{unsigned short}]{port,  }\item[{const std\+::string}]{server\+\_\+address }\end{DoxyParamCaption})}
+
+
+
+Given the parameter it configure the class for the server. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em port} & The port the server is listenning on \\
+\hline
+{\em server\+\_\+address} & The address of the server by default, 127.\+0.\+0.\+1 \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classUDPClient_a4200fe618f5d9a301d3a5d2fc0b35353}\label{classUDPClient_a4200fe618f5d9a301d3a5d2fc0b35353}} 
+\index{UDPClient@{UDPClient}!connectToServer@{connectToServer}}
+\index{connectToServer@{connectToServer}!UDPClient@{UDPClient}}
+\doxysubsubsection{\texorpdfstring{connectToServer()}{connectToServer()}}
+{\footnotesize\ttfamily bool UDPClient\+::connect\+To\+Server (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Try connecting to the server. 
+
+\begin{DoxyReturn}{Returns}
+True if the connection succeed else False 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classUDPClient_a3176c7c210aa59a865fde5414bd7efd5}\label{classUDPClient_a3176c7c210aa59a865fde5414bd7efd5}} 
+\index{UDPClient@{UDPClient}!createConnectionPacket@{createConnectionPacket}}
+\index{createConnectionPacket@{createConnectionPacket}!UDPClient@{UDPClient}}
+\doxysubsubsection{\texorpdfstring{createConnectionPacket()}{createConnectionPacket()}}
+{\footnotesize\ttfamily sf\+::\+Packet UDPClient\+::create\+Connection\+Packet (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Create a packet containing the informations to create connection with the correct format. 
+
+\begin{DoxyReturn}{Returns}
+Return the created packet 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classUDPClient_ad49f807b8c7a1c5a8093ca7a96f9bf1b}\label{classUDPClient_ad49f807b8c7a1c5a8093ca7a96f9bf1b}} 
+\index{UDPClient@{UDPClient}!createDisconnectionPacket@{createDisconnectionPacket}}
+\index{createDisconnectionPacket@{createDisconnectionPacket}!UDPClient@{UDPClient}}
+\doxysubsubsection{\texorpdfstring{createDisconnectionPacket()}{createDisconnectionPacket()}}
+{\footnotesize\ttfamily sf\+::\+Packet UDPClient\+::create\+Disconnection\+Packet (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Create a packet containing the informations to create disconnection with the correct format. 
+
+\begin{DoxyReturn}{Returns}
+Return the created packet 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classUDPClient_ae076ad7cc0628d3e55183d7c236f398b}\label{classUDPClient_ae076ad7cc0628d3e55183d7c236f398b}} 
+\index{UDPClient@{UDPClient}!createEnemyPacket@{createEnemyPacket}}
+\index{createEnemyPacket@{createEnemyPacket}!UDPClient@{UDPClient}}
+\doxysubsubsection{\texorpdfstring{createEnemyPacket()}{createEnemyPacket()}}
+{\footnotesize\ttfamily sf\+::\+Packet UDPClient\+::create\+Enemy\+Packet (\begin{DoxyParamCaption}\item[{int}]{x,  }\item[{int}]{y,  }\item[{int}]{health }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Create an enemy packet based on the given parameter. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em x} & \mbox{\hyperlink{structPosition}{Position}} on the x axe of the enemy \\
+\hline
+{\em y} & \mbox{\hyperlink{structPosition}{Position}} on the y axe of the enemy \\
+\hline
+{\em health} & \mbox{\hyperlink{structHealth}{Health}} of the enemy \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Return a packet containing the data of an enemy 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classINetworkInterface_a24ae6679fcef8224a0c6f3e3c258fced}{INetwork\+Interface}}.
+
+\mbox{\Hypertarget{classUDPClient_a6634d54dbf803d40f8fb4647fe09b755}\label{classUDPClient_a6634d54dbf803d40f8fb4647fe09b755}} 
+\index{UDPClient@{UDPClient}!createMissilePacket@{createMissilePacket}}
+\index{createMissilePacket@{createMissilePacket}!UDPClient@{UDPClient}}
+\doxysubsubsection{\texorpdfstring{createMissilePacket()}{createMissilePacket()}}
+{\footnotesize\ttfamily sf\+::\+Packet UDPClient\+::create\+Missile\+Packet (\begin{DoxyParamCaption}\item[{int}]{x,  }\item[{int}]{y }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Create a missile packet based on the given parameter. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em x} & \mbox{\hyperlink{structPosition}{Position}} on the x axe of the missile \\
+\hline
+{\em y} & \mbox{\hyperlink{structPosition}{Position}} on the y axe of the missile \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Return a packet containing the data of a missile entity 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classINetworkInterface_aa99ec7c9a2d0a31c59cfd8aee55a0a58}{INetwork\+Interface}}.
+
+\mbox{\Hypertarget{classUDPClient_a9a847fe1ee9b81b62e979e62a94acc26}\label{classUDPClient_a9a847fe1ee9b81b62e979e62a94acc26}} 
+\index{UDPClient@{UDPClient}!createPlayerPacket@{createPlayerPacket}}
+\index{createPlayerPacket@{createPlayerPacket}!UDPClient@{UDPClient}}
+\doxysubsubsection{\texorpdfstring{createPlayerPacket()}{createPlayerPacket()}}
+{\footnotesize\ttfamily sf\+::\+Packet UDPClient\+::create\+Player\+Packet (\begin{DoxyParamCaption}\item[{int}]{x,  }\item[{int}]{y,  }\item[{std\+::uint64\+\_\+t}]{id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Create a player packet based on the given parameter. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em x} & \mbox{\hyperlink{structPosition}{Position}} on the x axe of the player \\
+\hline
+{\em y} & \mbox{\hyperlink{structPosition}{Position}} on the y axe of the player \\
+\hline
+{\em health} & Int representing the health of the player \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Return a packet containing the stat of the player 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classINetworkInterface_a0f06df6235e50ae85936af2b93bdcb38}{INetwork\+Interface}}.
+
+\mbox{\Hypertarget{classUDPClient_a2d84efb206ea819d12b819444f239bdb}\label{classUDPClient_a2d84efb206ea819d12b819444f239bdb}} 
+\index{UDPClient@{UDPClient}!generateClientID@{generateClientID}}
+\index{generateClientID@{generateClientID}!UDPClient@{UDPClient}}
+\doxysubsubsection{\texorpdfstring{generateClientID()}{generateClientID()}}
+{\footnotesize\ttfamily std\+::string UDPClient\+::generate\+Client\+ID (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Generate a client\+ID. 
+
+\begin{DoxyReturn}{Returns}
+Return the string containing the client\+ID 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classUDPClient_a39882316d8f55a804e57f02edb4a5bf3}\label{classUDPClient_a39882316d8f55a804e57f02edb4a5bf3}} 
+\index{UDPClient@{UDPClient}!handleConnectionResponse@{handleConnectionResponse}}
+\index{handleConnectionResponse@{handleConnectionResponse}!UDPClient@{UDPClient}}
+\doxysubsubsection{\texorpdfstring{handleConnectionResponse()}{handleConnectionResponse()}}
+{\footnotesize\ttfamily void UDPClient\+::handle\+Connection\+Response (\begin{DoxyParamCaption}\item[{sf\+::\+Packet \&}]{packet }\end{DoxyParamCaption})}
+
+
+
+This is the method call when we received a packet from the server about connection, It tell us if the connection succeed and if we are the host or not. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em packet} & An sf\+::\+Packet containing the info about the connection \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classUDPClient_a3b1b676b14b142eb643b37794086e35d}\label{classUDPClient_a3b1b676b14b142eb643b37794086e35d}} 
+\index{UDPClient@{UDPClient}!handleEnemyPacket@{handleEnemyPacket}}
+\index{handleEnemyPacket@{handleEnemyPacket}!UDPClient@{UDPClient}}
+\doxysubsubsection{\texorpdfstring{handleEnemyPacket()}{handleEnemyPacket()}}
+{\footnotesize\ttfamily void UDPClient\+::handle\+Enemy\+Packet (\begin{DoxyParamCaption}\item[{sf\+::\+Packet}]{packet }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+The goal is to recreate or change an enemy from the received packet. The packet contain the data of an enemy. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em packet} & The packet containing the data of the enemy \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+None for now, but later it must return a struct/class of an enemy entity, Or create one in himself 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classINetworkInterface_abfbd26327152733751df016bcd421bb7}{INetwork\+Interface}}.
+
+\mbox{\Hypertarget{classUDPClient_ab13445961d3ef6f44e574aae746c630e}\label{classUDPClient_ab13445961d3ef6f44e574aae746c630e}} 
+\index{UDPClient@{UDPClient}!handleMissilePacket@{handleMissilePacket}}
+\index{handleMissilePacket@{handleMissilePacket}!UDPClient@{UDPClient}}
+\doxysubsubsection{\texorpdfstring{handleMissilePacket()}{handleMissilePacket()}}
+{\footnotesize\ttfamily void UDPClient\+::handle\+Missile\+Packet (\begin{DoxyParamCaption}\item[{sf\+::\+Packet}]{packet }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+The goal is to recreate or change a missile from the received packet. The packet contain the data of a missile. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em packet} & The packet containing the data of the missile \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+None for now, but later it must return a struct/class of a missile entity, Or create one in himself 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classINetworkInterface_a8f47ed0e020114fbe2ff83ecb37d0d61}{INetwork\+Interface}}.
+
+\mbox{\Hypertarget{classUDPClient_aeb62ffb3a51325dffc4a0009e35623ba}\label{classUDPClient_aeb62ffb3a51325dffc4a0009e35623ba}} 
+\index{UDPClient@{UDPClient}!handlePlayerPacket@{handlePlayerPacket}}
+\index{handlePlayerPacket@{handlePlayerPacket}!UDPClient@{UDPClient}}
+\doxysubsubsection{\texorpdfstring{handlePlayerPacket()}{handlePlayerPacket()}}
+{\footnotesize\ttfamily void UDPClient\+::handle\+Player\+Packet (\begin{DoxyParamCaption}\item[{sf\+::\+Packet}]{packet }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+The goal is to recreate or change a player from the received packet. The packet contain the data of a player. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em packet} & The packet containing the data of the player \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+None for now, but later it must return a struct/class of a player entity, Or create one in himself 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classINetworkInterface_ae1b4d5506bf4e7847b98d148c328b0e6}{INetwork\+Interface}}.
+
+\mbox{\Hypertarget{classUDPClient_a4dd8b9f18d513af28da5e421a2156cd6}\label{classUDPClient_a4dd8b9f18d513af28da5e421a2156cd6}} 
+\index{UDPClient@{UDPClient}!handleUpdateEnemy@{handleUpdateEnemy}}
+\index{handleUpdateEnemy@{handleUpdateEnemy}!UDPClient@{UDPClient}}
+\doxysubsubsection{\texorpdfstring{handleUpdateEnemy()}{handleUpdateEnemy()}}
+{\footnotesize\ttfamily void UDPClient\+::handle\+Update\+Enemy (\begin{DoxyParamCaption}\item[{sf\+::\+Packet}]{packet }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Handles updates for the enemy entity, based on received packet data. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em packet} & Packet containing updated enemy information. \\
+\hline
+\end{DoxyParams}
+
+
+Implements \mbox{\hyperlink{classINetworkInterface_afca273796f04887280cc1f8f76d5fbf6}{INetwork\+Interface}}.
+
+\mbox{\Hypertarget{classUDPClient_a95b033857f7052f1e8c118e7e3dd27b8}\label{classUDPClient_a95b033857f7052f1e8c118e7e3dd27b8}} 
+\index{UDPClient@{UDPClient}!handleUpdateMissile@{handleUpdateMissile}}
+\index{handleUpdateMissile@{handleUpdateMissile}!UDPClient@{UDPClient}}
+\doxysubsubsection{\texorpdfstring{handleUpdateMissile()}{handleUpdateMissile()}}
+{\footnotesize\ttfamily void UDPClient\+::handle\+Update\+Missile (\begin{DoxyParamCaption}\item[{sf\+::\+Packet}]{packet }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Handles updates for the missile entity, based on received packet data. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em packet} & Packet containing updated missile information. \\
+\hline
+\end{DoxyParams}
+
+
+Implements \mbox{\hyperlink{classINetworkInterface_a3aedab7d2b1b67991a2fc4d25afe8b60}{INetwork\+Interface}}.
+
+\mbox{\Hypertarget{classUDPClient_a9152c18cf2913d8dd245cac139b3dcee}\label{classUDPClient_a9152c18cf2913d8dd245cac139b3dcee}} 
+\index{UDPClient@{UDPClient}!handleUpdatePlayer@{handleUpdatePlayer}}
+\index{handleUpdatePlayer@{handleUpdatePlayer}!UDPClient@{UDPClient}}
+\doxysubsubsection{\texorpdfstring{handleUpdatePlayer()}{handleUpdatePlayer()}}
+{\footnotesize\ttfamily void UDPClient\+::handle\+Update\+Player (\begin{DoxyParamCaption}\item[{sf\+::\+Packet}]{packet }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Handles updates for the player entity, based on received packet data. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em packet} & Packet containing updated player information. \\
+\hline
+\end{DoxyParams}
+
+
+Implements \mbox{\hyperlink{classINetworkInterface_a12317e464ca508b0dbed6a045877fe76}{INetwork\+Interface}}.
+
+\mbox{\Hypertarget{classUDPClient_afdde2e84d916856b5e3825f1328c1054}\label{classUDPClient_afdde2e84d916856b5e3825f1328c1054}} 
+\index{UDPClient@{UDPClient}!processReceivedPacket@{processReceivedPacket}}
+\index{processReceivedPacket@{processReceivedPacket}!UDPClient@{UDPClient}}
+\doxysubsubsection{\texorpdfstring{processReceivedPacket()}{processReceivedPacket()}}
+{\footnotesize\ttfamily void UDPClient\+::process\+Received\+Packet (\begin{DoxyParamCaption}\item[{sf\+::\+Packet \&}]{packet }\end{DoxyParamCaption})}
+
+
+
+It process and handle the given packet. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em packet} & The packet to be treated \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classUDPClient_acfe201d94f91a32f1e7ca686abe471fe}\label{classUDPClient_acfe201d94f91a32f1e7ca686abe471fe}} 
+\index{UDPClient@{UDPClient}!send@{send}}
+\index{send@{send}!UDPClient@{UDPClient}}
+\doxysubsubsection{\texorpdfstring{send()}{send()}}
+{\footnotesize\ttfamily bool UDPClient\+::send (\begin{DoxyParamCaption}\item[{sf\+::\+Packet \&}]{packet }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Send data to the server in binary. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em packet} & The packet to send to the server \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if the packet sent successfully else False 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classINetworkInterface_a04c03dd65e05acc09cb02521ac1c4079}{INetwork\+Interface}}.
+
+\mbox{\Hypertarget{classUDPClient_a0d41030a896af599a2452cea9f53401d}\label{classUDPClient_a0d41030a896af599a2452cea9f53401d}} 
+\index{UDPClient@{UDPClient}!updateEnemyPacket@{updateEnemyPacket}}
+\index{updateEnemyPacket@{updateEnemyPacket}!UDPClient@{UDPClient}}
+\doxysubsubsection{\texorpdfstring{updateEnemyPacket()}{updateEnemyPacket()}}
+{\footnotesize\ttfamily sf\+::\+Packet UDPClient\+::update\+Enemy\+Packet (\begin{DoxyParamCaption}\item[{int}]{x,  }\item[{int}]{y,  }\item[{int}]{health }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Creates a packet with updated enemy data. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em x} & New X-\/coordinate of the enemy\textquotesingle{}s position. \\
+\hline
+{\em y} & New Y-\/coordinate of the enemy\textquotesingle{}s position. \\
+\hline
+{\em health} & Updated health points of the enemy. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Packet containing updated enemy information. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classINetworkInterface_a7f17b17b0c0584bc9291360885815634}{INetwork\+Interface}}.
+
+\mbox{\Hypertarget{classUDPClient_ad6001e98fce3e67bac9ed2038c914b37}\label{classUDPClient_ad6001e98fce3e67bac9ed2038c914b37}} 
+\index{UDPClient@{UDPClient}!updateMissilePacket@{updateMissilePacket}}
+\index{updateMissilePacket@{updateMissilePacket}!UDPClient@{UDPClient}}
+\doxysubsubsection{\texorpdfstring{updateMissilePacket()}{updateMissilePacket()}}
+{\footnotesize\ttfamily sf\+::\+Packet UDPClient\+::update\+Missile\+Packet (\begin{DoxyParamCaption}\item[{int}]{x,  }\item[{int}]{y }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Creates a packet with updated missile data. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em x} & New X-\/coordinate of the missile\textquotesingle{}s position. \\
+\hline
+{\em y} & New Y-\/coordinate of the missile\textquotesingle{}s position. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Packet containing updated missile information. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classINetworkInterface_ae064b3cb7b711cfbb9975eaefb001541}{INetwork\+Interface}}.
+
+\mbox{\Hypertarget{classUDPClient_ac1f34f38afe6bfeeacdd42cbc052ef49}\label{classUDPClient_ac1f34f38afe6bfeeacdd42cbc052ef49}} 
+\index{UDPClient@{UDPClient}!updatePlayerPacket@{updatePlayerPacket}}
+\index{updatePlayerPacket@{updatePlayerPacket}!UDPClient@{UDPClient}}
+\doxysubsubsection{\texorpdfstring{updatePlayerPacket()}{updatePlayerPacket()}}
+{\footnotesize\ttfamily sf\+::\+Packet UDPClient\+::update\+Player\+Packet (\begin{DoxyParamCaption}\item[{int}]{x,  }\item[{int}]{y,  }\item[{int}]{health }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Creates a packet with updated player data. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em x} & New X-\/coordinate of the player\textquotesingle{}s position. \\
+\hline
+{\em y} & New Y-\/coordinate of the player\textquotesingle{}s position. \\
+\hline
+{\em health} & Updated health points of the player. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Packet containing updated player information. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classINetworkInterface_a4e0290658ea1f75ee2b1f6c77bf1d7fc}{INetwork\+Interface}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+RType\+Client/include/UDPClient.\+hpp\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+RType\+Client/\+UDPServer/communication.\+cpp\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+RType\+Client/\+UDPServer/handler.\+cpp\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+RType\+Client/\+UDPServer/packet.\+cpp\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+RType\+Client/\+UDPServer/udpclient.\+cpp\end{DoxyCompactItemize}

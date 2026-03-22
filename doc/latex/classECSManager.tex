@@ -1,0 +1,484 @@
+\hypertarget{classECSManager}{}\doxysection{ECSManager Class Reference}
+\label{classECSManager}\index{ECSManager@{ECSManager}}
+Inheritance diagram for ECSManager\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{classECSManager}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classECSManager_a345f3ff41ecff0dddc57a9e858639e84}{ECSManager}} (sf\+::\+Render\+Window \&win, \mbox{\hyperlink{classINetworkInterface}{INetwork\+Interface}} $\ast$\mbox{\hyperlink{classECSManager_a0df23230d0e464225585ada5f3b394a6}{network\+Interface}})
+\begin{DoxyCompactList}\small\item\em Constructor for \mbox{\hyperlink{classECSManager}{ECSManager}}. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classECSManager_ad496f8108d405b0b599e4ff410d7c0d4}\label{classECSManager_ad496f8108d405b0b599e4ff410d7c0d4}} 
+\mbox{\hyperlink{classECSManager_ad496f8108d405b0b599e4ff410d7c0d4}{$\sim$\+ECSManager}} ()=default
+\begin{DoxyCompactList}\small\item\em Destructor for \mbox{\hyperlink{classECSManager}{ECSManager}}. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classECSManager_a105de151046f23a00f81d37e8f6db11d}\label{classECSManager_a105de151046f23a00f81d37e8f6db11d}} 
+void \mbox{\hyperlink{classECSManager_a105de151046f23a00f81d37e8f6db11d}{initialize}} ()
+\begin{DoxyCompactList}\small\item\em Initialize the game components and resources. This method is called at the start of the game. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classECSManager_a47259d715ec0ffdd20573fd019cabada}\label{classECSManager_a47259d715ec0ffdd20573fd019cabada}} 
+void \mbox{\hyperlink{classECSManager_a47259d715ec0ffdd20573fd019cabada}{update}} ()
+\begin{DoxyCompactList}\small\item\em Update the game state. This method is called in each frame to update the game logic. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classECSManager_a9139070983ebe78528d03f21bfbd8c22}\label{classECSManager_a9139070983ebe78528d03f21bfbd8c22}} 
+void \mbox{\hyperlink{classECSManager_a9139070983ebe78528d03f21bfbd8c22}{handle\+Input}} ()
+\begin{DoxyCompactList}\small\item\em Handle user input. This method processes user input events. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classECSManager_a8feb187d6487a776975aa60ebb2c6cea}\label{classECSManager_a8feb187d6487a776975aa60ebb2c6cea}} 
+void \mbox{\hyperlink{classECSManager_a8feb187d6487a776975aa60ebb2c6cea}{render}} ()
+\begin{DoxyCompactList}\small\item\em Render the game. This method is responsible for rendering game entities on the screen. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classECSManager_ab02450abee401f6ee48c6bdf6225ede3}\label{classECSManager_ab02450abee401f6ee48c6bdf6225ede3}} 
+void \mbox{\hyperlink{classECSManager_ab02450abee401f6ee48c6bdf6225ede3}{cleanup}} ()
+\begin{DoxyCompactList}\small\item\em Cleanup and release resources. This method is called when the game is exiting to release resources and perform cleanup. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structRenderContext}{Render\+Context}} \mbox{\hyperlink{classECSManager_a5891a7ad475adf0902101210ea69e43b}{get\+Context}} ()
+\begin{DoxyCompactList}\small\item\em Get the rendering context. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classRenderSystem}{Render\+System}} \mbox{\hyperlink{classECSManager_a31f4f8dbb08b450f4bd60c863a2f0577}{get\+Render\+System}} ()
+\begin{DoxyCompactList}\small\item\em Get the rendering system. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classMovementSystem}{Movement\+System}} \mbox{\hyperlink{classECSManager_aeda9b040eb68459154056ea9684b3b9a}{get\+Movement\+System}} ()
+\begin{DoxyCompactList}\small\item\em Get the movement system. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classControlSystem}{Control\+System}} \mbox{\hyperlink{classECSManager_a4259cdb86a1a7a62e046c91c566ebbcd}{get\+Control\+System}} ()
+\begin{DoxyCompactList}\small\item\em Get the control system. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classControlShipSystem}{Control\+Ship\+System}} \mbox{\hyperlink{classECSManager_a1a879ee02de4ed13e95df2f146967846}{get\+Control\+Ship\+System}} ()
+\begin{DoxyCompactList}\small\item\em Get the control ship system. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classAnimationSystem}{Animation\+System}} \mbox{\hyperlink{classECSManager_aafa17a378f96db9baf51327caf759af5}{get\+Animation\+System}} ()
+\begin{DoxyCompactList}\small\item\em Get the animation system. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classParallaxSystem}{Parallax\+System}} \mbox{\hyperlink{classECSManager_a93915a28dc302bdc7fd945fc09fefaca}{get\+Parallax\+System}} ()
+\begin{DoxyCompactList}\small\item\em Get the parallax system. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classECSManager_a9383d8f86755938d1f5c9b3650229525}{manage\+Resources}} (const \mbox{\hyperlink{structResource}{Resource}} \&resource, Resource\+Action action)
+\begin{DoxyCompactList}\small\item\em Manage game resources. This method allows you to manage resources (e.\+g., load, unload) based on the provided resource and action. \end{DoxyCompactList}\item 
+sf\+::\+Texture \& \mbox{\hyperlink{classECSManager_a385cffba88917cd668420fa949a5da26}{get\+Texture}} (const std\+::string \&name)
+\begin{DoxyCompactList}\small\item\em Get a texture by name. Retrieve a texture from the resource manager by its unique name. \end{DoxyCompactList}\item 
+sf\+::\+Sound\+Buffer \& \mbox{\hyperlink{classECSManager_ae67d72ab1670e9373d2760c2da328208}{get\+Sound}} (const std\+::string \&name)
+\begin{DoxyCompactList}\small\item\em Get a sound buffer by name. Retrieve a sound buffer from the resource manager by its unique name. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classECSManager_a7b9323021a406750eaf435e42403e24f}{on\+Entity\+Created}} (float x, float y) override
+\begin{DoxyCompactList}\small\item\em Called when a new entity is created in the game. This method is invoked when a new game entity is created, providing its initial position (x, y). \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classECSManager_aeaba55adfde11b34802e6d0f7f0833ba}\label{classECSManager_aeaba55adfde11b34802e6d0f7f0833ba}} 
+void \mbox{\hyperlink{classECSManager_aeaba55adfde11b34802e6d0f7f0833ba}{on\+Entity\+Updated}} () override
+\begin{DoxyCompactList}\small\item\em Called when an entity is updated in the game. This method is invoked when an existing game entity is updated. (No parameters needed) \end{DoxyCompactList}\item 
+Entity \mbox{\hyperlink{classECSManager_ad85a55dde0db216ab1969043f11013fd}{create\+Entity}} ()
+\begin{DoxyCompactList}\small\item\em Create a new entity in the game. This method creates a new game entity and returns its unique identifier (Entity). \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classECSManager_ad0ce2c166b07d3d9a7e4496e77f1b73d}{add\+Parallax}} (const std\+::string \&name, const sf\+::\+Vector2f \&position)
+\begin{DoxyCompactList}\small\item\em Add a parallax element to the game scene. This method adds a parallax element with a given name and position to the game scene. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classECSManager_a68a569bff20929dd2da15e468326dbe2}{add\+Player}} (const sf\+::\+Vector2f \&position)
+\begin{DoxyCompactList}\small\item\em Add a player entity to the game. This method adds a player entity to the game with the specified initial position. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classECSManager_a66139ca2179880c19160d1fa120689d2}{add\+Missile}} (const sf\+::\+Vector2f \&position)
+\begin{DoxyCompactList}\small\item\em Add a missile entity to the game. This method adds a missile entity to the game with the specified initial position. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classECSManager_a79dd6bc7596beeb2f051f8694f707cfc}{add\+Flash}} (const sf\+::\+Vector2f \&position)
+\begin{DoxyCompactList}\small\item\em Add a flash entity to the game. This method adds a flash entity to the game with the specified initial position. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classECSManager_a272cdfaccc30c8a6e561ff02e70f6785}{add\+Ennemy}} (const sf\+::\+Vector2f \&position)
+\begin{DoxyCompactList}\small\item\em Add an enemy entity to the game. This method adds an enemy entity to the game with the specified initial position. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classECSManager_a63b64526a1f8c99202e99556eac2a60b}{delete\+Entity}} (const Entity \&entity)
+\begin{DoxyCompactList}\small\item\em Delete an entity from the game. This method deletes the specified entity from the game. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classECSManager_a54d150b27479d960b53829623bdeb168}{add\+Component}} (const Entity \&entity, \mbox{\hyperlink{classIComponent}{IComponent}} $\ast$component)
+\begin{DoxyCompactList}\small\item\em Add a component to an entity. This method associates a given component with a specified entity. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classECSManager_ad5b98131a01fbd0fd76509a8c442f596}{remove\+Components}} (const Entity \&entity, const \mbox{\hyperlink{structComponentFilter}{Component\+Filter}} \&filter)
+\begin{DoxyCompactList}\small\item\em Remove components from an entity based on a filter. This method removes components from the specified entity based on a given filter. \end{DoxyCompactList}\item 
+std\+::vector$<$ Entity $>$ \mbox{\hyperlink{classECSManager_acc31174613cd8e50359d8e93c45f09f0}{get\+Entities\+With\+Components}} (const \mbox{\hyperlink{structComponentFilter}{Component\+Filter}} \&filter)
+\begin{DoxyCompactList}\small\item\em Get a list of entities with specific components. This method returns a list of entities that have components matching a given filter. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{classIComponent}{IComponent}} $\ast$ $>$ \mbox{\hyperlink{classECSManager_a64aaa107108cfde2119660f050863ac6}{get\+Components}} (const Entity \&entity)
+\begin{DoxyCompactList}\small\item\em Get all components of an entity. This method retrieves all components associated with the specified entity. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classIComponent}{IComponent}} $\ast$ \mbox{\hyperlink{classECSManager_a0e13928b545baa28ddcaf6fde4748af9}{get\+Component}} (const Entity \&entity, const Component\+Type \&type)
+\begin{DoxyCompactList}\small\item\em Get a specific component of an entity. This method retrieves a specific component associated with the specified entity. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classECSManager_a607618c28d44b4ec0500a1367801214d}\label{classECSManager_a607618c28d44b4ec0500a1367801214d}} 
+std\+::map$<$ Entity, std\+::vector$<$ \mbox{\hyperlink{classIComponent}{IComponent}} $\ast$ $>$ $>$ \mbox{\hyperlink{classECSManager_a607618c28d44b4ec0500a1367801214d}{entity\+Components}}
+\begin{DoxyCompactList}\small\item\em Map that associates entities with their components. Each entity is mapped to a vector of components it possesses. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classECSManager_a772d04e103739df564f82b9d9f4e93b6}\label{classECSManager_a772d04e103739df564f82b9d9f4e93b6}} 
+std\+::map$<$ std\+::string, sf\+::\+Texture $>$ \mbox{\hyperlink{classECSManager_a772d04e103739df564f82b9d9f4e93b6}{textures}}
+\begin{DoxyCompactList}\small\item\em Map that stores loaded textures by their unique names. Textures can be retrieved for rendering game entities. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classECSManager_a476fb2c5e8f14e2ca1faecc6e325848c}\label{classECSManager_a476fb2c5e8f14e2ca1faecc6e325848c}} 
+std\+::map$<$ std\+::string, sf\+::\+Sound\+Buffer $>$ \mbox{\hyperlink{classECSManager_a476fb2c5e8f14e2ca1faecc6e325848c}{sounds}}
+\begin{DoxyCompactList}\small\item\em Map that stores loaded sound buffers by their unique names. Sound buffers can be used for playing in-\/game sounds. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classECSManager_a0df23230d0e464225585ada5f3b394a6}\label{classECSManager_a0df23230d0e464225585ada5f3b394a6}} 
+\mbox{\hyperlink{classINetworkInterface}{INetwork\+Interface}} $\ast$ \mbox{\hyperlink{classECSManager_a0df23230d0e464225585ada5f3b394a6}{network\+Interface}}
+\begin{DoxyCompactList}\small\item\em Pointer to the network interface used for communication. This interface is responsible for handling network-\/related operations. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classECSManager_a345f3ff41ecff0dddc57a9e858639e84}\label{classECSManager_a345f3ff41ecff0dddc57a9e858639e84}} 
+\index{ECSManager@{ECSManager}!ECSManager@{ECSManager}}
+\index{ECSManager@{ECSManager}!ECSManager@{ECSManager}}
+\doxysubsubsection{\texorpdfstring{ECSManager()}{ECSManager()}}
+{\footnotesize\ttfamily ECSManager\+::\+ECSManager (\begin{DoxyParamCaption}\item[{sf\+::\+Render\+Window \&}]{win,  }\item[{\mbox{\hyperlink{classINetworkInterface}{INetwork\+Interface}} $\ast$}]{network\+Interface }\end{DoxyParamCaption})}
+
+
+
+Constructor for \mbox{\hyperlink{classECSManager}{ECSManager}}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em win} & Reference to the game\textquotesingle{}s render window. \\
+\hline
+{\em network\+Interface} & Pointer to the network interface. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classECSManager_a54d150b27479d960b53829623bdeb168}\label{classECSManager_a54d150b27479d960b53829623bdeb168}} 
+\index{ECSManager@{ECSManager}!addComponent@{addComponent}}
+\index{addComponent@{addComponent}!ECSManager@{ECSManager}}
+\doxysubsubsection{\texorpdfstring{addComponent()}{addComponent()}}
+{\footnotesize\ttfamily void ECSManager\+::add\+Component (\begin{DoxyParamCaption}\item[{const Entity \&}]{entity,  }\item[{\mbox{\hyperlink{classIComponent}{IComponent}} $\ast$}]{component }\end{DoxyParamCaption})}
+
+
+
+Add a component to an entity. This method associates a given component with a specified entity. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em entity} & The unique identifier of the entity. \\
+\hline
+{\em component} & A pointer to the component to be added. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classECSManager_a272cdfaccc30c8a6e561ff02e70f6785}\label{classECSManager_a272cdfaccc30c8a6e561ff02e70f6785}} 
+\index{ECSManager@{ECSManager}!addEnnemy@{addEnnemy}}
+\index{addEnnemy@{addEnnemy}!ECSManager@{ECSManager}}
+\doxysubsubsection{\texorpdfstring{addEnnemy()}{addEnnemy()}}
+{\footnotesize\ttfamily void ECSManager\+::add\+Ennemy (\begin{DoxyParamCaption}\item[{const sf\+::\+Vector2f \&}]{position }\end{DoxyParamCaption})}
+
+
+
+Add an enemy entity to the game. This method adds an enemy entity to the game with the specified initial position. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em position} & The initial position of the enemy entity. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classECSManager_a79dd6bc7596beeb2f051f8694f707cfc}\label{classECSManager_a79dd6bc7596beeb2f051f8694f707cfc}} 
+\index{ECSManager@{ECSManager}!addFlash@{addFlash}}
+\index{addFlash@{addFlash}!ECSManager@{ECSManager}}
+\doxysubsubsection{\texorpdfstring{addFlash()}{addFlash()}}
+{\footnotesize\ttfamily void ECSManager\+::add\+Flash (\begin{DoxyParamCaption}\item[{const sf\+::\+Vector2f \&}]{position }\end{DoxyParamCaption})}
+
+
+
+Add a flash entity to the game. This method adds a flash entity to the game with the specified initial position. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em position} & The initial position of the flash entity. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classECSManager_a66139ca2179880c19160d1fa120689d2}\label{classECSManager_a66139ca2179880c19160d1fa120689d2}} 
+\index{ECSManager@{ECSManager}!addMissile@{addMissile}}
+\index{addMissile@{addMissile}!ECSManager@{ECSManager}}
+\doxysubsubsection{\texorpdfstring{addMissile()}{addMissile()}}
+{\footnotesize\ttfamily void ECSManager\+::add\+Missile (\begin{DoxyParamCaption}\item[{const sf\+::\+Vector2f \&}]{position }\end{DoxyParamCaption})}
+
+
+
+Add a missile entity to the game. This method adds a missile entity to the game with the specified initial position. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em position} & The initial position of the missile entity. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classECSManager_ad0ce2c166b07d3d9a7e4496e77f1b73d}\label{classECSManager_ad0ce2c166b07d3d9a7e4496e77f1b73d}} 
+\index{ECSManager@{ECSManager}!addParallax@{addParallax}}
+\index{addParallax@{addParallax}!ECSManager@{ECSManager}}
+\doxysubsubsection{\texorpdfstring{addParallax()}{addParallax()}}
+{\footnotesize\ttfamily void ECSManager\+::add\+Parallax (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name,  }\item[{const sf\+::\+Vector2f \&}]{position }\end{DoxyParamCaption})}
+
+
+
+Add a parallax element to the game scene. This method adds a parallax element with a given name and position to the game scene. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The name of the parallax element. \\
+\hline
+{\em position} & The position (coordinates) of the parallax element. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classECSManager_a68a569bff20929dd2da15e468326dbe2}\label{classECSManager_a68a569bff20929dd2da15e468326dbe2}} 
+\index{ECSManager@{ECSManager}!addPlayer@{addPlayer}}
+\index{addPlayer@{addPlayer}!ECSManager@{ECSManager}}
+\doxysubsubsection{\texorpdfstring{addPlayer()}{addPlayer()}}
+{\footnotesize\ttfamily void ECSManager\+::add\+Player (\begin{DoxyParamCaption}\item[{const sf\+::\+Vector2f \&}]{position }\end{DoxyParamCaption})}
+
+
+
+Add a player entity to the game. This method adds a player entity to the game with the specified initial position. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em position} & The initial position of the player entity. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classECSManager_ad85a55dde0db216ab1969043f11013fd}\label{classECSManager_ad85a55dde0db216ab1969043f11013fd}} 
+\index{ECSManager@{ECSManager}!createEntity@{createEntity}}
+\index{createEntity@{createEntity}!ECSManager@{ECSManager}}
+\doxysubsubsection{\texorpdfstring{createEntity()}{createEntity()}}
+{\footnotesize\ttfamily Entity ECSManager\+::create\+Entity (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Create a new entity in the game. This method creates a new game entity and returns its unique identifier (Entity). 
+
+\begin{DoxyReturn}{Returns}
+The unique identifier of the newly created entity. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classECSManager_a63b64526a1f8c99202e99556eac2a60b}\label{classECSManager_a63b64526a1f8c99202e99556eac2a60b}} 
+\index{ECSManager@{ECSManager}!deleteEntity@{deleteEntity}}
+\index{deleteEntity@{deleteEntity}!ECSManager@{ECSManager}}
+\doxysubsubsection{\texorpdfstring{deleteEntity()}{deleteEntity()}}
+{\footnotesize\ttfamily void ECSManager\+::delete\+Entity (\begin{DoxyParamCaption}\item[{const Entity \&}]{entity }\end{DoxyParamCaption})}
+
+
+
+Delete an entity from the game. This method deletes the specified entity from the game. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em entity} & The unique identifier of the entity to be deleted. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classECSManager_aafa17a378f96db9baf51327caf759af5}\label{classECSManager_aafa17a378f96db9baf51327caf759af5}} 
+\index{ECSManager@{ECSManager}!getAnimationSystem@{getAnimationSystem}}
+\index{getAnimationSystem@{getAnimationSystem}!ECSManager@{ECSManager}}
+\doxysubsubsection{\texorpdfstring{getAnimationSystem()}{getAnimationSystem()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classAnimationSystem}{Animation\+System}} ECSManager\+::get\+Animation\+System (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Get the animation system. 
+
+\begin{DoxyReturn}{Returns}
+The animation system responsible for managing entity animations. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classECSManager_a0e13928b545baa28ddcaf6fde4748af9}\label{classECSManager_a0e13928b545baa28ddcaf6fde4748af9}} 
+\index{ECSManager@{ECSManager}!getComponent@{getComponent}}
+\index{getComponent@{getComponent}!ECSManager@{ECSManager}}
+\doxysubsubsection{\texorpdfstring{getComponent()}{getComponent()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classIComponent}{IComponent}} $\ast$ ECSManager\+::get\+Component (\begin{DoxyParamCaption}\item[{const Entity \&}]{entity,  }\item[{const Component\+Type \&}]{type }\end{DoxyParamCaption})}
+
+
+
+Get a specific component of an entity. This method retrieves a specific component associated with the specified entity. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em entity} & The unique identifier of the entity. \\
+\hline
+{\em type} & The type of the component to retrieve. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A pointer to the requested component, or nullptr if not found. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classECSManager_a64aaa107108cfde2119660f050863ac6}\label{classECSManager_a64aaa107108cfde2119660f050863ac6}} 
+\index{ECSManager@{ECSManager}!getComponents@{getComponents}}
+\index{getComponents@{getComponents}!ECSManager@{ECSManager}}
+\doxysubsubsection{\texorpdfstring{getComponents()}{getComponents()}}
+{\footnotesize\ttfamily std\+::vector$<$ \mbox{\hyperlink{classIComponent}{IComponent}} $\ast$ $>$ ECSManager\+::get\+Components (\begin{DoxyParamCaption}\item[{const Entity \&}]{entity }\end{DoxyParamCaption})}
+
+
+
+Get all components of an entity. This method retrieves all components associated with the specified entity. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em entity} & The unique identifier of the entity. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A vector of pointers to the components associated with the entity. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classECSManager_a5891a7ad475adf0902101210ea69e43b}\label{classECSManager_a5891a7ad475adf0902101210ea69e43b}} 
+\index{ECSManager@{ECSManager}!getContext@{getContext}}
+\index{getContext@{getContext}!ECSManager@{ECSManager}}
+\doxysubsubsection{\texorpdfstring{getContext()}{getContext()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structRenderContext}{Render\+Context}} ECSManager\+::get\+Context (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Get the rendering context. 
+
+\begin{DoxyReturn}{Returns}
+The rendering context used for rendering game entities. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classECSManager_a1a879ee02de4ed13e95df2f146967846}\label{classECSManager_a1a879ee02de4ed13e95df2f146967846}} 
+\index{ECSManager@{ECSManager}!getControlShipSystem@{getControlShipSystem}}
+\index{getControlShipSystem@{getControlShipSystem}!ECSManager@{ECSManager}}
+\doxysubsubsection{\texorpdfstring{getControlShipSystem()}{getControlShipSystem()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classControlShipSystem}{Control\+Ship\+System}} ECSManager\+::get\+Control\+Ship\+System (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Get the control ship system. 
+
+\begin{DoxyReturn}{Returns}
+The control ship system responsible for ship-\/specific controls. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classECSManager_a4259cdb86a1a7a62e046c91c566ebbcd}\label{classECSManager_a4259cdb86a1a7a62e046c91c566ebbcd}} 
+\index{ECSManager@{ECSManager}!getControlSystem@{getControlSystem}}
+\index{getControlSystem@{getControlSystem}!ECSManager@{ECSManager}}
+\doxysubsubsection{\texorpdfstring{getControlSystem()}{getControlSystem()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classControlSystem}{Control\+System}} ECSManager\+::get\+Control\+System (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Get the control system. 
+
+\begin{DoxyReturn}{Returns}
+The control system responsible for handling user input controls. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classECSManager_acc31174613cd8e50359d8e93c45f09f0}\label{classECSManager_acc31174613cd8e50359d8e93c45f09f0}} 
+\index{ECSManager@{ECSManager}!getEntitiesWithComponents@{getEntitiesWithComponents}}
+\index{getEntitiesWithComponents@{getEntitiesWithComponents}!ECSManager@{ECSManager}}
+\doxysubsubsection{\texorpdfstring{getEntitiesWithComponents()}{getEntitiesWithComponents()}}
+{\footnotesize\ttfamily std\+::vector$<$ Entity $>$ ECSManager\+::get\+Entities\+With\+Components (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{structComponentFilter}{Component\+Filter}} \&}]{filter }\end{DoxyParamCaption})}
+
+
+
+Get a list of entities with specific components. This method returns a list of entities that have components matching a given filter. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em filter} & The filter specifying which components to look for. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A vector of entities that meet the filter criteria. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classECSManager_aeda9b040eb68459154056ea9684b3b9a}\label{classECSManager_aeda9b040eb68459154056ea9684b3b9a}} 
+\index{ECSManager@{ECSManager}!getMovementSystem@{getMovementSystem}}
+\index{getMovementSystem@{getMovementSystem}!ECSManager@{ECSManager}}
+\doxysubsubsection{\texorpdfstring{getMovementSystem()}{getMovementSystem()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classMovementSystem}{Movement\+System}} ECSManager\+::get\+Movement\+System (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Get the movement system. 
+
+\begin{DoxyReturn}{Returns}
+The movement system responsible for handling entity movement. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classECSManager_a93915a28dc302bdc7fd945fc09fefaca}\label{classECSManager_a93915a28dc302bdc7fd945fc09fefaca}} 
+\index{ECSManager@{ECSManager}!getParallaxSystem@{getParallaxSystem}}
+\index{getParallaxSystem@{getParallaxSystem}!ECSManager@{ECSManager}}
+\doxysubsubsection{\texorpdfstring{getParallaxSystem()}{getParallaxSystem()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classParallaxSystem}{Parallax\+System}} ECSManager\+::get\+Parallax\+System (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Get the parallax system. 
+
+\begin{DoxyReturn}{Returns}
+The parallax system responsible for parallax background effects. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classECSManager_a31f4f8dbb08b450f4bd60c863a2f0577}\label{classECSManager_a31f4f8dbb08b450f4bd60c863a2f0577}} 
+\index{ECSManager@{ECSManager}!getRenderSystem@{getRenderSystem}}
+\index{getRenderSystem@{getRenderSystem}!ECSManager@{ECSManager}}
+\doxysubsubsection{\texorpdfstring{getRenderSystem()}{getRenderSystem()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classRenderSystem}{Render\+System}} ECSManager\+::get\+Render\+System (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Get the rendering system. 
+
+\begin{DoxyReturn}{Returns}
+The rendering system responsible for rendering game entities. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classECSManager_ae67d72ab1670e9373d2760c2da328208}\label{classECSManager_ae67d72ab1670e9373d2760c2da328208}} 
+\index{ECSManager@{ECSManager}!getSound@{getSound}}
+\index{getSound@{getSound}!ECSManager@{ECSManager}}
+\doxysubsubsection{\texorpdfstring{getSound()}{getSound()}}
+{\footnotesize\ttfamily sf\+::\+Sound\+Buffer \& ECSManager\+::get\+Sound (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name }\end{DoxyParamCaption})}
+
+
+
+Get a sound buffer by name. Retrieve a sound buffer from the resource manager by its unique name. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The name of the sound buffer to retrieve. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The reference to the requested sound buffer. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classECSManager_a385cffba88917cd668420fa949a5da26}\label{classECSManager_a385cffba88917cd668420fa949a5da26}} 
+\index{ECSManager@{ECSManager}!getTexture@{getTexture}}
+\index{getTexture@{getTexture}!ECSManager@{ECSManager}}
+\doxysubsubsection{\texorpdfstring{getTexture()}{getTexture()}}
+{\footnotesize\ttfamily sf\+::\+Texture \& ECSManager\+::get\+Texture (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name }\end{DoxyParamCaption})}
+
+
+
+Get a texture by name. Retrieve a texture from the resource manager by its unique name. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The name of the texture to retrieve. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The reference to the requested texture. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classECSManager_a9383d8f86755938d1f5c9b3650229525}\label{classECSManager_a9383d8f86755938d1f5c9b3650229525}} 
+\index{ECSManager@{ECSManager}!manageResources@{manageResources}}
+\index{manageResources@{manageResources}!ECSManager@{ECSManager}}
+\doxysubsubsection{\texorpdfstring{manageResources()}{manageResources()}}
+{\footnotesize\ttfamily void ECSManager\+::manage\+Resources (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{structResource}{Resource}} \&}]{resource,  }\item[{Resource\+Action}]{action }\end{DoxyParamCaption})}
+
+
+
+Manage game resources. This method allows you to manage resources (e.\+g., load, unload) based on the provided resource and action. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em resource} & The resource to manage. \\
+\hline
+{\em action} & The action to perform on the resource (e.\+g., load, unload). \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classECSManager_a7b9323021a406750eaf435e42403e24f}\label{classECSManager_a7b9323021a406750eaf435e42403e24f}} 
+\index{ECSManager@{ECSManager}!onEntityCreated@{onEntityCreated}}
+\index{onEntityCreated@{onEntityCreated}!ECSManager@{ECSManager}}
+\doxysubsubsection{\texorpdfstring{onEntityCreated()}{onEntityCreated()}}
+{\footnotesize\ttfamily void ECSManager\+::on\+Entity\+Created (\begin{DoxyParamCaption}\item[{float}]{x,  }\item[{float}]{y }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Called when a new entity is created in the game. This method is invoked when a new game entity is created, providing its initial position (x, y). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em x} & The X-\/coordinate of the new entity\textquotesingle{}s position. \\
+\hline
+{\em y} & The Y-\/coordinate of the new entity\textquotesingle{}s position. \\
+\hline
+\end{DoxyParams}
+
+
+Implements \mbox{\hyperlink{classINetworkListener_a29b0fc1265ae975e3ab7578f94e78b0c}{INetwork\+Listener}}.
+
+\mbox{\Hypertarget{classECSManager_ad5b98131a01fbd0fd76509a8c442f596}\label{classECSManager_ad5b98131a01fbd0fd76509a8c442f596}} 
+\index{ECSManager@{ECSManager}!removeComponents@{removeComponents}}
+\index{removeComponents@{removeComponents}!ECSManager@{ECSManager}}
+\doxysubsubsection{\texorpdfstring{removeComponents()}{removeComponents()}}
+{\footnotesize\ttfamily void ECSManager\+::remove\+Components (\begin{DoxyParamCaption}\item[{const Entity \&}]{entity,  }\item[{const \mbox{\hyperlink{structComponentFilter}{Component\+Filter}} \&}]{filter }\end{DoxyParamCaption})}
+
+
+
+Remove components from an entity based on a filter. This method removes components from the specified entity based on a given filter. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em entity} & The unique identifier of the entity. \\
+\hline
+{\em filter} & The filter specifying which components to remove. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+ECSManager/ECSManager.\+hpp\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+ECSManager/ECSManager.\+cpp\end{DoxyCompactItemize}

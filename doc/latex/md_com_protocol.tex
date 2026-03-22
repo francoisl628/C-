@@ -1,0 +1,82 @@
+\hypertarget{md_com_protocol_autotoc_md1}{}\doxysection{Introduction}\label{md_com_protocol_autotoc_md1}
+\hypertarget{md_com_protocol_autotoc_md2}{}\doxysubsection{Purpose}\label{md_com_protocol_autotoc_md2}
+This document describes the binary communication protocol used in the \char`\"{}\+R-\/\+Type\char`\"{} game, a cooperative multiplayer Shmup-\/type game. The intention is to enable anyone to develop a client that is compatible with our game server.\hypertarget{md_com_protocol_autotoc_md3}{}\doxysubsection{Scope}\label{md_com_protocol_autotoc_md3}
+This protocol covers all communications between the client and the server, including session initiation, game state transfer, player commands, and error handling.\hypertarget{md_com_protocol_autotoc_md4}{}\doxysection{Protocol Overview}\label{md_com_protocol_autotoc_md4}
+\hypertarget{md_com_protocol_autotoc_md5}{}\doxysubsection{Binary Protocol}\label{md_com_protocol_autotoc_md5}
+The protocol uses a binary format for efficiency and speed. Each message is structured with multiple fields, including a header and a body.\hypertarget{md_com_protocol_autotoc_md6}{}\doxysubsection{UDP Usage}\label{md_com_protocol_autotoc_md6}
+UDP is chosen for its low latency. Messages can be lost or arrive out of sequence; hence, the protocol must handle these scenarios.\hypertarget{md_com_protocol_autotoc_md7}{}\doxysection{Message Structure}\label{md_com_protocol_autotoc_md7}
+\hypertarget{md_com_protocol_autotoc_md8}{}\doxysubsection{General Format}\label{md_com_protocol_autotoc_md8}
+Each message follows this format\+:
+
+Header\+: Identifies the message type, size, and other metadata. Body\+: Specific data for the message.\hypertarget{md_com_protocol_autotoc_md9}{}\doxysubsection{Message Types}\label{md_com_protocol_autotoc_md9}
+Initialization\+: Establishes a connection between the client and server. Game\+State\+: Transmits the current state of the game. Player\+Command\+: Sends player commands. Server\+Response\+: \mbox{\hyperlink{classServer}{Server}} response to player commands.\hypertarget{md_com_protocol_autotoc_md10}{}\doxysection{Detailed Message Specifications}\label{md_com_protocol_autotoc_md10}
+\hypertarget{md_com_protocol_autotoc_md11}{}\doxysubsection{Initialization Message}\label{md_com_protocol_autotoc_md11}
+Field 1\+: Protocol version. Field 2\+: Session ID.\hypertarget{md_com_protocol_autotoc_md12}{}\doxysubsection{Game\+State Message}\label{md_com_protocol_autotoc_md12}
+Field 1\+: Player positions. Field 2\+: Enemy states.\hypertarget{md_com_protocol_autotoc_md13}{}\doxysubsection{Player\+Command Message}\label{md_com_protocol_autotoc_md13}
+Field 1\+: Command (e.\+g., move, shoot). Field 2\+: Command parameters.\hypertarget{md_com_protocol_autotoc_md14}{}\doxysection{Examples}\label{md_com_protocol_autotoc_md14}
+\hypertarget{md_com_protocol_autotoc_md15}{}\doxysubsection{Example 1\+: Player Connection Initialization}\label{md_com_protocol_autotoc_md15}
+Client to \mbox{\hyperlink{classServer}{Server}}\+: Request to Join
+\begin{DoxyItemize}
+\item Message Type\+: Initialization Request
+\item Fields\+:
+\begin{DoxyItemize}
+\item Protocol Version\+: 1.\+0
+\item Client ID\+: \mbox{[}Unique Client Identifier\mbox{]}
+\end{DoxyItemize}
+\end{DoxyItemize}
+
+\mbox{\hyperlink{classServer}{Server}} to Client\+: Acknowledgement
+\begin{DoxyItemize}
+\item Message Type\+: Initialization Acknowledgement
+\item Fields\+: Session ID\+: \mbox{[}Generated Session Identifier\mbox{]} Status\+: Success/\+Failure
+\end{DoxyItemize}\hypertarget{md_com_protocol_autotoc_md16}{}\doxysubsection{Example 2\+: Game State Update}\label{md_com_protocol_autotoc_md16}
+\mbox{\hyperlink{classServer}{Server}} to Client\+: \mbox{\hyperlink{classGame}{Game}} \mbox{\hyperlink{structState}{State}}
+\begin{DoxyItemize}
+\item Message Type\+: Game\+State
+\item Fields\+:
+\begin{DoxyItemize}
+\item Player Positions\+: \mbox{[}Array of Player Positions\mbox{]}
+\item Enemy States\+: \mbox{[}Array of Enemy Types and Positions\mbox{]}
+\item \mbox{\hyperlink{classGame}{Game}} Time\+: \mbox{[}Current \mbox{\hyperlink{classGame}{Game}} Time\mbox{]}
+\end{DoxyItemize}
+\end{DoxyItemize}\hypertarget{md_com_protocol_autotoc_md17}{}\doxysubsection{Example 3\+: Player Command -\/ Move}\label{md_com_protocol_autotoc_md17}
+Client to \mbox{\hyperlink{classServer}{Server}}\+: Move Command
+\begin{DoxyItemize}
+\item Message Type\+: Player\+Command
+\item Fields\+:
+\begin{DoxyItemize}
+\item Command Type\+: Move
+\item Direction\+: Up/\+Down/\+Left/\+Right
+\item Player ID\+: \mbox{[}Unique Player Identifier\mbox{]}
+\end{DoxyItemize}
+\end{DoxyItemize}
+
+\mbox{\hyperlink{classServer}{Server}} to Client\+: Move Acknowledgement
+\begin{DoxyItemize}
+\item Message Type\+: Server\+Response
+\item Fields\+:
+\begin{DoxyItemize}
+\item Response to\+: Move
+\item Status\+: Success/\+Failure
+\item Updated \mbox{\hyperlink{structPosition}{Position}}\+: \mbox{[}New Player \mbox{\hyperlink{structPosition}{Position}}\mbox{]}
+\end{DoxyItemize}
+\end{DoxyItemize}\hypertarget{md_com_protocol_autotoc_md18}{}\doxysubsection{Example 4\+: Handling Lost Messages}\label{md_com_protocol_autotoc_md18}
+Scenario\+: Lost Player\+Command Message
+\begin{DoxyItemize}
+\item Description\+: A Player\+Command message is lost in transmission.
+\item Client Action\+: Client retransmits the command after a timeout.
+\item \mbox{\hyperlink{classServer}{Server}} Action\+: \mbox{\hyperlink{classServer}{Server}} processes the retransmitted command upon receipt.
+\end{DoxyItemize}\hypertarget{md_com_protocol_autotoc_md19}{}\doxysubsection{Example 5\+: Malformed Message Handling}\label{md_com_protocol_autotoc_md19}
+Scenario\+: Malformed \mbox{\hyperlink{classGame}{Game}} \mbox{\hyperlink{structState}{State}} Message
+\begin{DoxyItemize}
+\item Description\+: \mbox{\hyperlink{classServer}{Server}} sends a Game\+State message with missing fields.
+\item \mbox{\hyperlink{classServer}{Server}} Action\+: \mbox{\hyperlink{classServer}{Server}} logs the error and re-\/attempts to send a complete Game\+State message.
+\item Client Action\+: Client ignores the malformed message and waits for the next update.
+\end{DoxyItemize}\hypertarget{md_com_protocol_autotoc_md20}{}\doxysection{Error Handling}\label{md_com_protocol_autotoc_md20}
+\hypertarget{md_com_protocol_autotoc_md21}{}\doxysubsection{Malformed Messages}\label{md_com_protocol_autotoc_md21}
+Strategy\+: Ignore malformed messages. Logging\+: Record errors for later analysis.\hypertarget{md_com_protocol_autotoc_md22}{}\doxysubsection{Lost or Out-\/of-\/\+Sequence Messages}\label{md_com_protocol_autotoc_md22}
+Strategy\+: Use retransmission mechanisms or state recovery.\hypertarget{md_com_protocol_autotoc_md23}{}\doxysection{Implementation Guidelines}\label{md_com_protocol_autotoc_md23}
+\hypertarget{md_com_protocol_autotoc_md24}{}\doxysubsection{Client Implementation}\label{md_com_protocol_autotoc_md24}
+Guidelines\+: How to implement a client in accordance with this protocol.\hypertarget{md_com_protocol_autotoc_md25}{}\doxysubsection{Server Implementation}\label{md_com_protocol_autotoc_md25}
+Guidelines\+: Tips for setting up the server.\hypertarget{md_com_protocol_autotoc_md26}{}\doxysection{Conclusion}\label{md_com_protocol_autotoc_md26}
+This document provides a framework for the development and implementation of the communication protocol for the \char`\"{}\+R-\/\+Type\char`\"{} game. It is crucial that implementations adhere to these specifications to ensure a consistent and secure gaming experience. 

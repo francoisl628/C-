@@ -1,0 +1,46 @@
+\hypertarget{classStateSystem}{}\doxysection{State\+System Class Reference}
+\label{classStateSystem}\index{StateSystem@{StateSystem}}
+
+
+Manages entity states within the game. The {\ttfamily \mbox{\hyperlink{classStateSystem}{State\+System}}} class is responsible for managing the states of various entities in the game. It handles transitions between different entity states, such as alive, explosion, and dead.  
+
+
+
+
+{\ttfamily \#include $<$Systems.\+hpp$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classStateSystem_a3e134bb3ab78f613e3ced862876badd7}\label{classStateSystem_a3e134bb3ab78f613e3ced862876badd7}} 
+\mbox{\hyperlink{classStateSystem_a3e134bb3ab78f613e3ced862876badd7}{State\+System}} ()=default
+\begin{DoxyCompactList}\small\item\em Constructs a {\ttfamily \mbox{\hyperlink{classStateSystem}{State\+System}}}. The constructor initializes the {\ttfamily \mbox{\hyperlink{classStateSystem}{State\+System}}} instance. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classStateSystem_aab261ca66b4d561e0e2a533b7b632921}{update}} (\mbox{\hyperlink{classECSManager}{ECSManager}} \&manager)
+\begin{DoxyCompactList}\small\item\em Updates entity states. This function is called to update the states of game entities, such as transitioning from alive to explosion. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Manages entity states within the game. The {\ttfamily \mbox{\hyperlink{classStateSystem}{State\+System}}} class is responsible for managing the states of various entities in the game. It handles transitions between different entity states, such as alive, explosion, and dead. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classStateSystem_aab261ca66b4d561e0e2a533b7b632921}\label{classStateSystem_aab261ca66b4d561e0e2a533b7b632921}} 
+\index{StateSystem@{StateSystem}!update@{update}}
+\index{update@{update}!StateSystem@{StateSystem}}
+\doxysubsubsection{\texorpdfstring{update()}{update()}}
+{\footnotesize\ttfamily void State\+System\+::update (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classECSManager}{ECSManager}} \&}]{manager }\end{DoxyParamCaption})}
+
+
+
+Updates entity states. This function is called to update the states of game entities, such as transitioning from alive to explosion. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em manager} & Reference to the ECS manager controlling the game entities. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+ECSManager/Systems.\+hpp\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+ECSManager/Systems.\+cpp\end{DoxyCompactItemize}

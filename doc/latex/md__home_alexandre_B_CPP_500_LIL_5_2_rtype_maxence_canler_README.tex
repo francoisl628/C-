@@ -1,0 +1,44 @@
+\hypertarget{md__home_alexandre_B_CPP_500_LIL_5_2_rtype_maxence_canler_README_autotoc_md85}{}\doxysection{Purpose}\label{md__home_alexandre_B_CPP_500_LIL_5_2_rtype_maxence_canler_README_autotoc_md85}
+The aim of this \char`\"{}\+RType\char`\"{} project is to develop a \char`\"{}\+Horizontal Shmup\char`\"{} type game with cooperative multiplayer features, supporting up to 4 players simultaneously.
+
+This game is divided into two main parts, both of which are to be developed using the C++ programming language. The game should be self-\/compiling with CMake, automatically installing all its dependencies.
+
+The first part concerns the \mbox{\hyperlink{classGame}{Game}} \mbox{\hyperlink{classServer}{Server}}. It is through this server that players will receive the necessary information for the graphical display. For example, it will notify players about the appearance of monsters.
+
+The second and final part relates to the client side, encompassing everything to do with graphics and the display of information received from the server. Thus, this part handles direct interactions with the user.\hypertarget{md__home_alexandre_B_CPP_500_LIL_5_2_rtype_maxence_canler_README_autotoc_md86}{}\doxysection{Dependencies and Supported Platforms}\label{md__home_alexandre_B_CPP_500_LIL_5_2_rtype_maxence_canler_README_autotoc_md86}
+None dependencies are required, all dependencies are built during the cmake process. There is the used dependencies \+:
+\begin{DoxyItemize}
+\item SFML (Graphical lib to display the game to the user)
+\item Asio (For all the Server/\+Client Interactions through network)
+\end{DoxyItemize}
+
+The project is multiplatform and can be run on Linux and Windows system.\hypertarget{md__home_alexandre_B_CPP_500_LIL_5_2_rtype_maxence_canler_README_autotoc_md87}{}\doxysection{Build Project}\label{md__home_alexandre_B_CPP_500_LIL_5_2_rtype_maxence_canler_README_autotoc_md87}
+\hypertarget{md__home_alexandre_B_CPP_500_LIL_5_2_rtype_maxence_canler_README_autotoc_md88}{}\doxysubsection{Generate Binary}\label{md__home_alexandre_B_CPP_500_LIL_5_2_rtype_maxence_canler_README_autotoc_md88}
+\hypertarget{md__home_alexandre_B_CPP_500_LIL_5_2_rtype_maxence_canler_README_autotoc_md89}{}\doxysubsubsection{CMake Build}\label{md__home_alexandre_B_CPP_500_LIL_5_2_rtype_maxence_canler_README_autotoc_md89}
+To build project with CMake, enter this command at the root \+: cmake -\/B build/
+
+It is possible to specify which binary to build or not \+: cmake -\/DBUILD\+\_\+\+SERVER=OFF -\/DBUILD\+\_\+\+CLIENT=ON -\/B build/\hypertarget{md__home_alexandre_B_CPP_500_LIL_5_2_rtype_maxence_canler_README_autotoc_md90}{}\doxysubsubsection{Build The Binary From Makefile}\label{md__home_alexandre_B_CPP_500_LIL_5_2_rtype_maxence_canler_README_autotoc_md90}
+make -\/C build/
+
+From this command binaries will be created in the bin/ directory \+:
+\begin{DoxyItemize}
+\item r-\/type\+\_\+client
+\item r-\/type\+\_\+server
+\end{DoxyItemize}\hypertarget{md__home_alexandre_B_CPP_500_LIL_5_2_rtype_maxence_canler_README_autotoc_md91}{}\doxysubsubsection{Clean The Binary}\label{md__home_alexandre_B_CPP_500_LIL_5_2_rtype_maxence_canler_README_autotoc_md91}
+If you want to clean the project\+: make clean -\/C build/\hypertarget{md__home_alexandre_B_CPP_500_LIL_5_2_rtype_maxence_canler_README_autotoc_md92}{}\doxysubsection{How to Use}\label{md__home_alexandre_B_CPP_500_LIL_5_2_rtype_maxence_canler_README_autotoc_md92}
+\hypertarget{md__home_alexandre_B_CPP_500_LIL_5_2_rtype_maxence_canler_README_autotoc_md93}{}\doxysubsubsection{ \+Server}\label{md__home_alexandre_B_CPP_500_LIL_5_2_rtype_maxence_canler_README_autotoc_md93}
+To launch the server with default port (54000) ./bin/r-\/type\+\_\+server
+
+Or you can specify the port, for example 12000 \+: ./bin/r-\/type\+\_\+server 12000\hypertarget{md__home_alexandre_B_CPP_500_LIL_5_2_rtype_maxence_canler_README_autotoc_md94}{}\doxysubsubsection{Client}\label{md__home_alexandre_B_CPP_500_LIL_5_2_rtype_maxence_canler_README_autotoc_md94}
+To launch the client which will connect to the server\+: ./bin/r-\/type\+\_\+client\hypertarget{md__home_alexandre_B_CPP_500_LIL_5_2_rtype_maxence_canler_README_autotoc_md95}{}\doxysection{Authors}\label{md__home_alexandre_B_CPP_500_LIL_5_2_rtype_maxence_canler_README_autotoc_md95}
+
+\begin{DoxyItemize}
+\item Maxence Canler (\mbox{\hyperlink{classServer}{Server}} Part)
+\item Crestien Alexandre (Graphical Part)
+\item François Legry (Graphical Part)
+\item Valentin Gallerand (\mbox{\hyperlink{classServer}{Server}} Part)
+\item Victor Braun (Graphical Part)
+\end{DoxyItemize}\hypertarget{md__home_alexandre_B_CPP_500_LIL_5_2_rtype_maxence_canler_README_autotoc_md96}{}\doxysection{Useful Links/\+Reference}\label{md__home_alexandre_B_CPP_500_LIL_5_2_rtype_maxence_canler_README_autotoc_md96}
+Developper Documentation -\/$>$
+
+Protocol Documentation -\/$>$ 

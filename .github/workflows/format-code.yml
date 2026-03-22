@@ -1,0 +1,28 @@
+# code formatter based on .clang-format
+name: Auto-format C++ Code
+
+on:
+  push:
+
+jobs:
+  format:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v2
+
+      - name: Install clang-format
+        run: sudo apt-get install clang-format
+
+      - name: Format code
+        run: |
+          find . -regex '.*\.\(cpp\|hpp\|cc\|cxx\|h\|hh\)' -exec clang-format -style=file -i {} +
+
+      - name: Commit and push if needed
+        run: |
+          git config --global user.name 'Your Name'
+          git config --global user.email 'your.email@example.com'
+          git add .
+          git diff-index --quiet HEAD || git commit -m "Automated code format"
+          git push

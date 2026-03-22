@@ -1,0 +1,345 @@
+\hypertarget{classINetworkInterface}{}\doxysection{INetwork\+Interface Class Reference}
+\label{classINetworkInterface}\index{INetworkInterface@{INetworkInterface}}
+
+
+Interface for network communications, defining methods for sending and creating different types of packets.  
+
+
+
+
+{\ttfamily \#include $<$INetwork\+Interface.\+hpp$>$}
+
+Inheritance diagram for INetwork\+Interface\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{classINetworkInterface}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual bool \mbox{\hyperlink{classINetworkInterface_a04c03dd65e05acc09cb02521ac1c4079}{send}} (sf\+::\+Packet \&packet)=0
+\begin{DoxyCompactList}\small\item\em Sends a packet over the network. \end{DoxyCompactList}\item 
+virtual sf\+::\+Packet \mbox{\hyperlink{classINetworkInterface_a0f06df6235e50ae85936af2b93bdcb38}{create\+Player\+Packet}} (int x, int y, std\+::uint64\+\_\+t id)=0
+\begin{DoxyCompactList}\small\item\em Creates a packet with player creation data. \end{DoxyCompactList}\item 
+virtual sf\+::\+Packet \mbox{\hyperlink{classINetworkInterface_aa99ec7c9a2d0a31c59cfd8aee55a0a58}{create\+Missile\+Packet}} (int x, int y)=0
+\begin{DoxyCompactList}\small\item\em Creates a packet with missile creation data. \end{DoxyCompactList}\item 
+virtual sf\+::\+Packet \mbox{\hyperlink{classINetworkInterface_a24ae6679fcef8224a0c6f3e3c258fced}{create\+Enemy\+Packet}} (int x, int y, int health)=0
+\begin{DoxyCompactList}\small\item\em Creates a packet with enemy creation data. \end{DoxyCompactList}\item 
+virtual sf\+::\+Packet \mbox{\hyperlink{classINetworkInterface_a4e0290658ea1f75ee2b1f6c77bf1d7fc}{update\+Player\+Packet}} (int x, int y, int health)=0
+\begin{DoxyCompactList}\small\item\em Creates a packet with updated player data. \end{DoxyCompactList}\item 
+virtual sf\+::\+Packet \mbox{\hyperlink{classINetworkInterface_ae064b3cb7b711cfbb9975eaefb001541}{update\+Missile\+Packet}} (int x, int y)=0
+\begin{DoxyCompactList}\small\item\em Creates a packet with updated missile data. \end{DoxyCompactList}\item 
+virtual sf\+::\+Packet \mbox{\hyperlink{classINetworkInterface_a7f17b17b0c0584bc9291360885815634}{update\+Enemy\+Packet}} (int x, int y, int health)=0
+\begin{DoxyCompactList}\small\item\em Creates a packet with updated enemy data. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{classINetworkInterface_ae1b4d5506bf4e7847b98d148c328b0e6}{handle\+Player\+Packet}} (sf\+::\+Packet packet)=0
+\begin{DoxyCompactList}\small\item\em Handles the player-\/related packet received from the network. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{classINetworkInterface_a8f47ed0e020114fbe2ff83ecb37d0d61}{handle\+Missile\+Packet}} (sf\+::\+Packet packet)=0
+\begin{DoxyCompactList}\small\item\em Handles the missile-\/related packet received from the network. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{classINetworkInterface_abfbd26327152733751df016bcd421bb7}{handle\+Enemy\+Packet}} (sf\+::\+Packet packet)=0
+\begin{DoxyCompactList}\small\item\em Handles the enemy-\/related packet received from the network. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{classINetworkInterface_a12317e464ca508b0dbed6a045877fe76}{handle\+Update\+Player}} (sf\+::\+Packet packet)=0
+\begin{DoxyCompactList}\small\item\em Handles updates for the player entity, based on received packet data. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{classINetworkInterface_a3aedab7d2b1b67991a2fc4d25afe8b60}{handle\+Update\+Missile}} (sf\+::\+Packet packet)=0
+\begin{DoxyCompactList}\small\item\em Handles updates for the missile entity, based on received packet data. \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{classINetworkInterface_afca273796f04887280cc1f8f76d5fbf6}{handle\+Update\+Enemy}} (sf\+::\+Packet packet)=0
+\begin{DoxyCompactList}\small\item\em Handles updates for the enemy entity, based on received packet data. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Interface for network communications, defining methods for sending and creating different types of packets. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classINetworkInterface_a24ae6679fcef8224a0c6f3e3c258fced}\label{classINetworkInterface_a24ae6679fcef8224a0c6f3e3c258fced}} 
+\index{INetworkInterface@{INetworkInterface}!createEnemyPacket@{createEnemyPacket}}
+\index{createEnemyPacket@{createEnemyPacket}!INetworkInterface@{INetworkInterface}}
+\doxysubsubsection{\texorpdfstring{createEnemyPacket()}{createEnemyPacket()}}
+{\footnotesize\ttfamily virtual sf\+::\+Packet INetwork\+Interface\+::create\+Enemy\+Packet (\begin{DoxyParamCaption}\item[{int}]{x,  }\item[{int}]{y,  }\item[{int}]{health }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Creates a packet with enemy creation data. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em x} & X-\/coordinate of the enemy\textquotesingle{}s position. \\
+\hline
+{\em y} & Y-\/coordinate of the enemy\textquotesingle{}s position. \\
+\hline
+{\em health} & \mbox{\hyperlink{structHealth}{Health}} points of the enemy. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Packet containing enemy creation information. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{classUDPClient_ae076ad7cc0628d3e55183d7c236f398b}{UDPClient}}.
+
+\mbox{\Hypertarget{classINetworkInterface_aa99ec7c9a2d0a31c59cfd8aee55a0a58}\label{classINetworkInterface_aa99ec7c9a2d0a31c59cfd8aee55a0a58}} 
+\index{INetworkInterface@{INetworkInterface}!createMissilePacket@{createMissilePacket}}
+\index{createMissilePacket@{createMissilePacket}!INetworkInterface@{INetworkInterface}}
+\doxysubsubsection{\texorpdfstring{createMissilePacket()}{createMissilePacket()}}
+{\footnotesize\ttfamily virtual sf\+::\+Packet INetwork\+Interface\+::create\+Missile\+Packet (\begin{DoxyParamCaption}\item[{int}]{x,  }\item[{int}]{y }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Creates a packet with missile creation data. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em x} & X-\/coordinate of the missile\textquotesingle{}s position. \\
+\hline
+{\em y} & Y-\/coordinate of the missile\textquotesingle{}s position. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Packet containing missile creation information. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{classUDPClient_a6634d54dbf803d40f8fb4647fe09b755}{UDPClient}}.
+
+\mbox{\Hypertarget{classINetworkInterface_a0f06df6235e50ae85936af2b93bdcb38}\label{classINetworkInterface_a0f06df6235e50ae85936af2b93bdcb38}} 
+\index{INetworkInterface@{INetworkInterface}!createPlayerPacket@{createPlayerPacket}}
+\index{createPlayerPacket@{createPlayerPacket}!INetworkInterface@{INetworkInterface}}
+\doxysubsubsection{\texorpdfstring{createPlayerPacket()}{createPlayerPacket()}}
+{\footnotesize\ttfamily virtual sf\+::\+Packet INetwork\+Interface\+::create\+Player\+Packet (\begin{DoxyParamCaption}\item[{int}]{x,  }\item[{int}]{y,  }\item[{std\+::uint64\+\_\+t}]{id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Creates a packet with player creation data. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em x} & X-\/coordinate of the player\textquotesingle{}s position. \\
+\hline
+{\em y} & Y-\/coordinate of the player\textquotesingle{}s position. \\
+\hline
+{\em id} & Unique identifier for the player. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Packet containing player creation information. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{classUDPClient_a9a847fe1ee9b81b62e979e62a94acc26}{UDPClient}}.
+
+\mbox{\Hypertarget{classINetworkInterface_abfbd26327152733751df016bcd421bb7}\label{classINetworkInterface_abfbd26327152733751df016bcd421bb7}} 
+\index{INetworkInterface@{INetworkInterface}!handleEnemyPacket@{handleEnemyPacket}}
+\index{handleEnemyPacket@{handleEnemyPacket}!INetworkInterface@{INetworkInterface}}
+\doxysubsubsection{\texorpdfstring{handleEnemyPacket()}{handleEnemyPacket()}}
+{\footnotesize\ttfamily virtual void INetwork\+Interface\+::handle\+Enemy\+Packet (\begin{DoxyParamCaption}\item[{sf\+::\+Packet}]{packet }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Handles the enemy-\/related packet received from the network. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em packet} & Packet containing enemy information, such as position, state, or other relevant data. \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \mbox{\hyperlink{classUDPClient_a3b1b676b14b142eb643b37794086e35d}{UDPClient}}.
+
+\mbox{\Hypertarget{classINetworkInterface_a8f47ed0e020114fbe2ff83ecb37d0d61}\label{classINetworkInterface_a8f47ed0e020114fbe2ff83ecb37d0d61}} 
+\index{INetworkInterface@{INetworkInterface}!handleMissilePacket@{handleMissilePacket}}
+\index{handleMissilePacket@{handleMissilePacket}!INetworkInterface@{INetworkInterface}}
+\doxysubsubsection{\texorpdfstring{handleMissilePacket()}{handleMissilePacket()}}
+{\footnotesize\ttfamily virtual void INetwork\+Interface\+::handle\+Missile\+Packet (\begin{DoxyParamCaption}\item[{sf\+::\+Packet}]{packet }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Handles the missile-\/related packet received from the network. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em packet} & Packet containing missile information, typically used for tracking missile movement or state changes. \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \mbox{\hyperlink{classUDPClient_ab13445961d3ef6f44e574aae746c630e}{UDPClient}}.
+
+\mbox{\Hypertarget{classINetworkInterface_ae1b4d5506bf4e7847b98d148c328b0e6}\label{classINetworkInterface_ae1b4d5506bf4e7847b98d148c328b0e6}} 
+\index{INetworkInterface@{INetworkInterface}!handlePlayerPacket@{handlePlayerPacket}}
+\index{handlePlayerPacket@{handlePlayerPacket}!INetworkInterface@{INetworkInterface}}
+\doxysubsubsection{\texorpdfstring{handlePlayerPacket()}{handlePlayerPacket()}}
+{\footnotesize\ttfamily virtual void INetwork\+Interface\+::handle\+Player\+Packet (\begin{DoxyParamCaption}\item[{sf\+::\+Packet}]{packet }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Handles the player-\/related packet received from the network. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em packet} & Packet containing player information, typically used for creation or updates. \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \mbox{\hyperlink{classUDPClient_aeb62ffb3a51325dffc4a0009e35623ba}{UDPClient}}.
+
+\mbox{\Hypertarget{classINetworkInterface_afca273796f04887280cc1f8f76d5fbf6}\label{classINetworkInterface_afca273796f04887280cc1f8f76d5fbf6}} 
+\index{INetworkInterface@{INetworkInterface}!handleUpdateEnemy@{handleUpdateEnemy}}
+\index{handleUpdateEnemy@{handleUpdateEnemy}!INetworkInterface@{INetworkInterface}}
+\doxysubsubsection{\texorpdfstring{handleUpdateEnemy()}{handleUpdateEnemy()}}
+{\footnotesize\ttfamily virtual void INetwork\+Interface\+::handle\+Update\+Enemy (\begin{DoxyParamCaption}\item[{sf\+::\+Packet}]{packet }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Handles updates for the enemy entity, based on received packet data. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em packet} & Packet containing updated enemy information. \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \mbox{\hyperlink{classUDPClient_a4dd8b9f18d513af28da5e421a2156cd6}{UDPClient}}.
+
+\mbox{\Hypertarget{classINetworkInterface_a3aedab7d2b1b67991a2fc4d25afe8b60}\label{classINetworkInterface_a3aedab7d2b1b67991a2fc4d25afe8b60}} 
+\index{INetworkInterface@{INetworkInterface}!handleUpdateMissile@{handleUpdateMissile}}
+\index{handleUpdateMissile@{handleUpdateMissile}!INetworkInterface@{INetworkInterface}}
+\doxysubsubsection{\texorpdfstring{handleUpdateMissile()}{handleUpdateMissile()}}
+{\footnotesize\ttfamily virtual void INetwork\+Interface\+::handle\+Update\+Missile (\begin{DoxyParamCaption}\item[{sf\+::\+Packet}]{packet }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Handles updates for the missile entity, based on received packet data. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em packet} & Packet containing updated missile information. \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \mbox{\hyperlink{classUDPClient_a95b033857f7052f1e8c118e7e3dd27b8}{UDPClient}}.
+
+\mbox{\Hypertarget{classINetworkInterface_a12317e464ca508b0dbed6a045877fe76}\label{classINetworkInterface_a12317e464ca508b0dbed6a045877fe76}} 
+\index{INetworkInterface@{INetworkInterface}!handleUpdatePlayer@{handleUpdatePlayer}}
+\index{handleUpdatePlayer@{handleUpdatePlayer}!INetworkInterface@{INetworkInterface}}
+\doxysubsubsection{\texorpdfstring{handleUpdatePlayer()}{handleUpdatePlayer()}}
+{\footnotesize\ttfamily virtual void INetwork\+Interface\+::handle\+Update\+Player (\begin{DoxyParamCaption}\item[{sf\+::\+Packet}]{packet }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Handles updates for the player entity, based on received packet data. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em packet} & Packet containing updated player information. \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \mbox{\hyperlink{classUDPClient_a9152c18cf2913d8dd245cac139b3dcee}{UDPClient}}.
+
+\mbox{\Hypertarget{classINetworkInterface_a04c03dd65e05acc09cb02521ac1c4079}\label{classINetworkInterface_a04c03dd65e05acc09cb02521ac1c4079}} 
+\index{INetworkInterface@{INetworkInterface}!send@{send}}
+\index{send@{send}!INetworkInterface@{INetworkInterface}}
+\doxysubsubsection{\texorpdfstring{send()}{send()}}
+{\footnotesize\ttfamily virtual bool INetwork\+Interface\+::send (\begin{DoxyParamCaption}\item[{sf\+::\+Packet \&}]{packet }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Sends a packet over the network. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em packet} & Packet to be sent. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if sending is successful, false otherwise. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{classUDPClient_acfe201d94f91a32f1e7ca686abe471fe}{UDPClient}}.
+
+\mbox{\Hypertarget{classINetworkInterface_a7f17b17b0c0584bc9291360885815634}\label{classINetworkInterface_a7f17b17b0c0584bc9291360885815634}} 
+\index{INetworkInterface@{INetworkInterface}!updateEnemyPacket@{updateEnemyPacket}}
+\index{updateEnemyPacket@{updateEnemyPacket}!INetworkInterface@{INetworkInterface}}
+\doxysubsubsection{\texorpdfstring{updateEnemyPacket()}{updateEnemyPacket()}}
+{\footnotesize\ttfamily virtual sf\+::\+Packet INetwork\+Interface\+::update\+Enemy\+Packet (\begin{DoxyParamCaption}\item[{int}]{x,  }\item[{int}]{y,  }\item[{int}]{health }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Creates a packet with updated enemy data. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em x} & New X-\/coordinate of the enemy\textquotesingle{}s position. \\
+\hline
+{\em y} & New Y-\/coordinate of the enemy\textquotesingle{}s position. \\
+\hline
+{\em health} & Updated health points of the enemy. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Packet containing updated enemy information. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{classUDPClient_a0d41030a896af599a2452cea9f53401d}{UDPClient}}.
+
+\mbox{\Hypertarget{classINetworkInterface_ae064b3cb7b711cfbb9975eaefb001541}\label{classINetworkInterface_ae064b3cb7b711cfbb9975eaefb001541}} 
+\index{INetworkInterface@{INetworkInterface}!updateMissilePacket@{updateMissilePacket}}
+\index{updateMissilePacket@{updateMissilePacket}!INetworkInterface@{INetworkInterface}}
+\doxysubsubsection{\texorpdfstring{updateMissilePacket()}{updateMissilePacket()}}
+{\footnotesize\ttfamily virtual sf\+::\+Packet INetwork\+Interface\+::update\+Missile\+Packet (\begin{DoxyParamCaption}\item[{int}]{x,  }\item[{int}]{y }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Creates a packet with updated missile data. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em x} & New X-\/coordinate of the missile\textquotesingle{}s position. \\
+\hline
+{\em y} & New Y-\/coordinate of the missile\textquotesingle{}s position. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Packet containing updated missile information. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{classUDPClient_ad6001e98fce3e67bac9ed2038c914b37}{UDPClient}}.
+
+\mbox{\Hypertarget{classINetworkInterface_a4e0290658ea1f75ee2b1f6c77bf1d7fc}\label{classINetworkInterface_a4e0290658ea1f75ee2b1f6c77bf1d7fc}} 
+\index{INetworkInterface@{INetworkInterface}!updatePlayerPacket@{updatePlayerPacket}}
+\index{updatePlayerPacket@{updatePlayerPacket}!INetworkInterface@{INetworkInterface}}
+\doxysubsubsection{\texorpdfstring{updatePlayerPacket()}{updatePlayerPacket()}}
+{\footnotesize\ttfamily virtual sf\+::\+Packet INetwork\+Interface\+::update\+Player\+Packet (\begin{DoxyParamCaption}\item[{int}]{x,  }\item[{int}]{y,  }\item[{int}]{health }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Creates a packet with updated player data. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em x} & New X-\/coordinate of the player\textquotesingle{}s position. \\
+\hline
+{\em y} & New Y-\/coordinate of the player\textquotesingle{}s position. \\
+\hline
+{\em health} & Updated health points of the player. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Packet containing updated player information. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{classUDPClient_ac1f34f38afe6bfeeacdd42cbc052ef49}{UDPClient}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+RType\+Client/INetwork\+Interface.\+hpp\end{DoxyCompactItemize}

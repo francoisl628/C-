@@ -1,0 +1,105 @@
+\hypertarget{structAnimation}{}\doxysection{Animation Struct Reference}
+\label{structAnimation}\index{Animation@{Animation}}
+
+
+Component representing an animation. Inherits from the \mbox{\hyperlink{classIComponent}{IComponent}} interface.  
+
+
+
+
+{\ttfamily \#include $<$Components.\+hpp$>$}
+
+Inheritance diagram for Animation\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{structAnimation}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{structAnimation_a4c294d8ee848291f5da25a7d6360601f}\label{structAnimation_a4c294d8ee848291f5da25a7d6360601f}} 
+\mbox{\hyperlink{structAnimation_a4c294d8ee848291f5da25a7d6360601f}{Animation}} ()=default
+\begin{DoxyCompactList}\small\item\em Default constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structAnimation_ad8d05633a5358d3f78e42c930a394858}{Animation}} (const std\+::vector$<$ sf\+::\+Texture $>$ \&frames, const sf\+::\+Int\+Rect rect, float frame\+Duration, bool looping, Mode\+Animation mode)
+\begin{DoxyCompactList}\small\item\em Constructor to initialize animation parameters. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{structAnimation_a371d02410656a5f4d1627d351e46d39b}{get\+Type}} () const override
+\begin{DoxyCompactList}\small\item\em Overridden method from \mbox{\hyperlink{classIComponent}{IComponent}} to get the component type. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{structAnimation_a82a3415cece1e7444f5bb62eb0b74efe}\label{structAnimation_a82a3415cece1e7444f5bb62eb0b74efe}} 
+std\+::vector$<$ sf\+::\+Texture $>$ {\bfseries frames}
+\item 
+\mbox{\Hypertarget{structAnimation_ad349c69cd5b0273fccd2dbe4d92e9982}\label{structAnimation_ad349c69cd5b0273fccd2dbe4d92e9982}} 
+sf\+::\+Int\+Rect {\bfseries rect}
+\item 
+\mbox{\Hypertarget{structAnimation_af788e0be911294832335d1010609ab93}\label{structAnimation_af788e0be911294832335d1010609ab93}} 
+float {\bfseries frame\+Duration}
+\item 
+\mbox{\Hypertarget{structAnimation_a92e9b486565f490c578ad4fd42695aae}\label{structAnimation_a92e9b486565f490c578ad4fd42695aae}} 
+int {\bfseries current\+Frame\+Index}
+\item 
+\mbox{\Hypertarget{structAnimation_a3be1931ff56b23ed13d2a3588049c773}\label{structAnimation_a3be1931ff56b23ed13d2a3588049c773}} 
+float {\bfseries elapsed\+Time}
+\item 
+\mbox{\Hypertarget{structAnimation_acb37f27db7ff408ad5aac5b66562de01}\label{structAnimation_acb37f27db7ff408ad5aac5b66562de01}} 
+bool {\bfseries looping}
+\item 
+\mbox{\Hypertarget{structAnimation_a9a14dc094f30cbf6a916cb689ea7a8e1}\label{structAnimation_a9a14dc094f30cbf6a916cb689ea7a8e1}} 
+Mode\+Animation {\bfseries mode}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Component representing an animation. Inherits from the \mbox{\hyperlink{classIComponent}{IComponent}} interface. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{structAnimation_ad8d05633a5358d3f78e42c930a394858}\label{structAnimation_ad8d05633a5358d3f78e42c930a394858}} 
+\index{Animation@{Animation}!Animation@{Animation}}
+\index{Animation@{Animation}!Animation@{Animation}}
+\doxysubsubsection{\texorpdfstring{Animation()}{Animation()}}
+{\footnotesize\ttfamily Animation\+::\+Animation (\begin{DoxyParamCaption}\item[{const std\+::vector$<$ sf\+::\+Texture $>$ \&}]{frames,  }\item[{const sf\+::\+Int\+Rect}]{rect,  }\item[{float}]{frame\+Duration,  }\item[{bool}]{looping,  }\item[{Mode\+Animation}]{mode }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor to initialize animation parameters. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em frames} & Textures representing animation frames. \\
+\hline
+{\em rect} & Int\+Rect defining the texture area for the current frame. \\
+\hline
+{\em frame\+Duration} & Duration (in seconds) for each frame. \\
+\hline
+{\em looping} & Indicates whether the animation should loop. \\
+\hline
+{\em mode} & Mode of animation (e.\+g., Play, Pause). \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{structAnimation_a371d02410656a5f4d1627d351e46d39b}\label{structAnimation_a371d02410656a5f4d1627d351e46d39b}} 
+\index{Animation@{Animation}!getType@{getType}}
+\index{getType@{getType}!Animation@{Animation}}
+\doxysubsubsection{\texorpdfstring{getType()}{getType()}}
+{\footnotesize\ttfamily std\+::string Animation\+::get\+Type (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Overridden method from \mbox{\hyperlink{classIComponent}{IComponent}} to get the component type. 
+
+\begin{DoxyReturn}{Returns}
+String representing the \mbox{\hyperlink{structAnimation}{Animation}} component. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classIComponent_a524fa90a77b7a61b2aff989c2bbe9621}{IComponent}}.
+
+
+
+The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+ECSManager/Components.\+hpp\end{DoxyCompactItemize}

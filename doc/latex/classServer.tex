@@ -1,0 +1,358 @@
+\hypertarget{classServer}{}\doxysection{Server Class Reference}
+\label{classServer}\index{Server@{Server}}
+Inheritance diagram for Server\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{classServer}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classServer_ad5ec9462b520e59f7ea831e157ee5e59}\label{classServer_ad5ec9462b520e59f7ea831e157ee5e59}} 
+\mbox{\hyperlink{classServer_ad5ec9462b520e59f7ea831e157ee5e59}{Server}} ()
+\begin{DoxyCompactList}\small\item\em Init server with UDP socket listening on the default port DEFAULT\+\_\+\+SERVER\+\_\+\+PORT. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classServer_afdc204b21eae699fb44042665c44bbd0}{Server}} (unsigned short port)
+\begin{DoxyCompactList}\small\item\em Init server with UDP socket listening on the specified port. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classServer_a836442f1bc5870bde3d986e77d19b3aa}\label{classServer_a836442f1bc5870bde3d986e77d19b3aa}} 
+void \mbox{\hyperlink{classServer_a836442f1bc5870bde3d986e77d19b3aa}{start}} () override
+\begin{DoxyCompactList}\small\item\em Start the server with the initialisation of the required ressources, and the listening for connections. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classServer_ad9c1038f0c5b57aec4e77865dbe7d9cd}\label{classServer_ad9c1038f0c5b57aec4e77865dbe7d9cd}} 
+void \mbox{\hyperlink{classServer_ad9c1038f0c5b57aec4e77865dbe7d9cd}{stop}} () override
+\begin{DoxyCompactList}\small\item\em Stop the server, destroy all the ressources used by the server and stop the threads. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classServer_af2eed9ecddfdb71bffc38fc73ec29228}{send}} (const std\+::string \&message, const asio\+::ip\+::udp\+::endpoint \&destination) override
+\begin{DoxyCompactList}\small\item\em Send a message to a specific client using UDP. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classServer_a276398e378924bca5d667fac9d273054}{set\+Packet\+Handler}} (std\+::function$<$ void(const std\+::string \&, const asio\+::ip\+::udp\+::endpoint \&)$>$ handler) override
+\begin{DoxyCompactList}\small\item\em Set a callback function for each packet receive, this way the server can handle correctly the data. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classServer_ab169ae0509df0c441ba88a74b81caabd}{serialize\+Data}} (const \mbox{\hyperlink{classCommunicationData}{Communication\+Data}} \&data)
+\begin{DoxyCompactList}\small\item\em Transform the given \mbox{\hyperlink{classCommunicationData}{Communication\+Data}} into formatted data able to be send and receive by the client. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classCommunicationData}{Communication\+Data}} \mbox{\hyperlink{classServer_adc623d5244d9cb7bd0c34d1ee5ec69fb}{deserialize\+Data}} (const std\+::string \&data)
+\begin{DoxyCompactList}\small\item\em Transform a data object receive from client into a \mbox{\hyperlink{classCommunicationData}{Communication\+Data}} object. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classServer_afdc204b21eae699fb44042665c44bbd0}{Server}} (unsigned short port)
+\begin{DoxyCompactList}\small\item\em Set the different variable, configure the server and then handle in a different thread the message and the run loop. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classServer_a4b3aa2579cb1c8cd1d069582c14d0fa6}\label{classServer_a4b3aa2579cb1c8cd1d069582c14d0fa6}} 
+\mbox{\hyperlink{classServer_a4b3aa2579cb1c8cd1d069582c14d0fa6}{$\sim$\+Server}} ()
+\begin{DoxyCompactList}\small\item\em Stop the thread and the server. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classServer_a1a241efbafb22cb02d6318569919cf7e}\label{classServer_a1a241efbafb22cb02d6318569919cf7e}} 
+void \mbox{\hyperlink{classServer_a1a241efbafb22cb02d6318569919cf7e}{configure\+Server}} ()
+\begin{DoxyCompactList}\small\item\em Configure the socket and all the necessary thing for the server. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classServer_abb27d30b40a94326e3fd629d3b30b7d5}\label{classServer_abb27d30b40a94326e3fd629d3b30b7d5}} 
+void \mbox{\hyperlink{classServer_abb27d30b40a94326e3fd629d3b30b7d5}{run}} ()
+\begin{DoxyCompactList}\small\item\em Principal loop to send the update to the clients. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classServer_a07c45a7e101a3926d8f9685c3c5d14e4}\label{classServer_a07c45a7e101a3926d8f9685c3c5d14e4}} 
+void \mbox{\hyperlink{classServer_a07c45a7e101a3926d8f9685c3c5d14e4}{stop}} ()
+\begin{DoxyCompactList}\small\item\em Stop the game loop. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classServer_a2bf8d5573bded6c26ec81823b8221a61}\label{classServer_a2bf8d5573bded6c26ec81823b8221a61}} 
+void \mbox{\hyperlink{classServer_a2bf8d5573bded6c26ec81823b8221a61}{message\+Listener}} ()
+\begin{DoxyCompactList}\small\item\em Listen for incomming message from clients. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classServer_adf1db4e12c437eebaed08b7cf2a25dc5}{handle\+Packet}} (sf\+::\+Packet packet, const sf\+::\+Ip\+Address \&sender, unsigned short sender\+Port)
+\begin{DoxyCompactList}\small\item\em Handle the packets. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classServer_aee8d25fcfad90e63d7bd73e46e51a333}{handle\+Message\+Type}} (const std\+::string \&message\+Type, sf\+::\+Packet \&packet, const sf\+::\+Ip\+Address \&sender, unsigned short sender\+Port)
+\begin{DoxyCompactList}\small\item\em Given a message, it checks the message type and call the appropriate method. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classServer_abb1ab2539ff30bfb411b863cec3f1648}{handle\+Disconnection}} (const sf\+::\+Ip\+Address \&sender, unsigned short sender\+Port)
+\begin{DoxyCompactList}\small\item\em To call when message type correspond to a disconnection, it delete the client to the client list. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classServer_a23789be308590babcc0a1ca6597253ff}{handle\+Connection\+Request}} (const sf\+::\+Ip\+Address \&sender, unsigned short sender\+Port, sf\+::\+Packet packet)
+\begin{DoxyCompactList}\small\item\em To call when message type correspond to a connection, it add the client to the client list. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classServer_ad2f9bee7251037ee86bb33d91ead5c19}{notify\+Players}} (sf\+::\+Packet packet)
+\begin{DoxyCompactList}\small\item\em Notify all clients connected to the server. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classServer_a3bd74b6245a10e994750999178991e63}{handle\+Player\+Packet}} (const sf\+::\+Ip\+Address \&sender, unsigned short sender\+Port, sf\+::\+Packet packet)
+\begin{DoxyCompactList}\small\item\em This is the method called when the server received a packet of type player, It re create and re direct the packet to the clients (except the one who send it) \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classServer_ac605522ab0d86f28f2e990dbd3f14939}{handle\+Missile\+Packet}} (const sf\+::\+Ip\+Address \&sender, unsigned short sender\+Port, sf\+::\+Packet packet)
+\begin{DoxyCompactList}\small\item\em This is the method called when the server received a packet of type missile, It re create and re direct the packet to the clients (except the one who send it) \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classServer_af1fd022b088550fece95153e82a3a13a}{handle\+Enemy\+Packet}} (const sf\+::\+Ip\+Address \&sender, unsigned short sender\+Port, sf\+::\+Packet packet)
+\begin{DoxyCompactList}\small\item\em This is the method called when the server received a packet of type enemy, It re create and re direct the packet to the clients (except the one who send it) \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classServer_a6605d8aa96e01099ce2a113adc3d489e}{notify\+Players\+Except}} (sf\+::\+Packet packet, const sf\+::\+Ip\+Address \&sender, unsigned short sender\+Port)
+\begin{DoxyCompactList}\small\item\em It send a sf\+::\+Packet to all the clients except the one given in parameter. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classServer_a9ebfef896b35bb660e53ec3225d6fb40}{generate\+Session\+ID}} ()
+\begin{DoxyCompactList}\small\item\em Used to generate an id for a session. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classServer_afdc204b21eae699fb44042665c44bbd0}\label{classServer_afdc204b21eae699fb44042665c44bbd0}} 
+\index{Server@{Server}!Server@{Server}}
+\index{Server@{Server}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{Server()}{Server()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily Server\+::\+Server (\begin{DoxyParamCaption}\item[{unsigned short}]{port }\end{DoxyParamCaption})}
+
+
+
+Init server with UDP socket listening on the specified port. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em port} & Port to be used by the server (must be a non-\/negative integer) \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classServer_afdc204b21eae699fb44042665c44bbd0}\label{classServer_afdc204b21eae699fb44042665c44bbd0}} 
+\index{Server@{Server}!Server@{Server}}
+\index{Server@{Server}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{Server()}{Server()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily Server\+::\+Server (\begin{DoxyParamCaption}\item[{unsigned short}]{port }\end{DoxyParamCaption})}
+
+
+
+Set the different variable, configure the server and then handle in a different thread the message and the run loop. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em port} & Port on which the server will listen \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classServer_adc623d5244d9cb7bd0c34d1ee5ec69fb}\label{classServer_adc623d5244d9cb7bd0c34d1ee5ec69fb}} 
+\index{Server@{Server}!deserializeData@{deserializeData}}
+\index{deserializeData@{deserializeData}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{deserializeData()}{deserializeData()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classCommunicationData}{Communication\+Data}} Server\+::deserialize\+Data (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{data }\end{DoxyParamCaption})}
+
+
+
+Transform a data object receive from client into a \mbox{\hyperlink{classCommunicationData}{Communication\+Data}} object. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em data} & The data object to be transformed \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classServer_a9ebfef896b35bb660e53ec3225d6fb40}\label{classServer_a9ebfef896b35bb660e53ec3225d6fb40}} 
+\index{Server@{Server}!generateSessionID@{generateSessionID}}
+\index{generateSessionID@{generateSessionID}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{generateSessionID()}{generateSessionID()}}
+{\footnotesize\ttfamily std\+::string Server\+::generate\+Session\+ID (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Used to generate an id for a session. 
+
+\begin{DoxyReturn}{Returns}
+Return a string representing the session id 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classServer_a23789be308590babcc0a1ca6597253ff}\label{classServer_a23789be308590babcc0a1ca6597253ff}} 
+\index{Server@{Server}!handleConnectionRequest@{handleConnectionRequest}}
+\index{handleConnectionRequest@{handleConnectionRequest}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{handleConnectionRequest()}{handleConnectionRequest()}}
+{\footnotesize\ttfamily void Server\+::handle\+Connection\+Request (\begin{DoxyParamCaption}\item[{const sf\+::\+Ip\+Address \&}]{sender,  }\item[{unsigned short}]{sender\+Port,  }\item[{sf\+::\+Packet}]{packet }\end{DoxyParamCaption})}
+
+
+
+To call when message type correspond to a connection, it add the client to the client list. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em sender} & IP address of the potential client \\
+\hline
+{\em sender\+Port} & Port address of the potential client \\
+\hline
+{\em packet} & The received packet \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classServer_abb1ab2539ff30bfb411b863cec3f1648}\label{classServer_abb1ab2539ff30bfb411b863cec3f1648}} 
+\index{Server@{Server}!handleDisconnection@{handleDisconnection}}
+\index{handleDisconnection@{handleDisconnection}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{handleDisconnection()}{handleDisconnection()}}
+{\footnotesize\ttfamily void Server\+::handle\+Disconnection (\begin{DoxyParamCaption}\item[{const sf\+::\+Ip\+Address \&}]{sender,  }\item[{unsigned short}]{sender\+Port }\end{DoxyParamCaption})}
+
+
+
+To call when message type correspond to a disconnection, it delete the client to the client list. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em sender} & IP address of the client \\
+\hline
+{\em sender\+Port} & Port address of the client \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classServer_af1fd022b088550fece95153e82a3a13a}\label{classServer_af1fd022b088550fece95153e82a3a13a}} 
+\index{Server@{Server}!handleEnemyPacket@{handleEnemyPacket}}
+\index{handleEnemyPacket@{handleEnemyPacket}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{handleEnemyPacket()}{handleEnemyPacket()}}
+{\footnotesize\ttfamily void Server\+::handle\+Enemy\+Packet (\begin{DoxyParamCaption}\item[{const sf\+::\+Ip\+Address \&}]{sender,  }\item[{unsigned short}]{sender\+Port,  }\item[{sf\+::\+Packet}]{packet }\end{DoxyParamCaption})}
+
+
+
+This is the method called when the server received a packet of type enemy, It re create and re direct the packet to the clients (except the one who send it) 
+
+
+\begin{DoxyParams}{Parameters}
+{\em send} & An sf\+::\+Ip\+Address representing the ip address of the sender \\
+\hline
+{\em sender\+Port} & An unsigned short representing the port of the sender \\
+\hline
+{\em packet} & An sf\+::\+Packet containing the info about a enemy \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classServer_aee8d25fcfad90e63d7bd73e46e51a333}\label{classServer_aee8d25fcfad90e63d7bd73e46e51a333}} 
+\index{Server@{Server}!handleMessageType@{handleMessageType}}
+\index{handleMessageType@{handleMessageType}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{handleMessageType()}{handleMessageType()}}
+{\footnotesize\ttfamily void Server\+::handle\+Message\+Type (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{message\+Type,  }\item[{sf\+::\+Packet \&}]{packet,  }\item[{const sf\+::\+Ip\+Address \&}]{sender,  }\item[{unsigned short}]{sender\+Port }\end{DoxyParamCaption})}
+
+
+
+Given a message, it checks the message type and call the appropriate method. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em message\+Type} & The message to be checked \\
+\hline
+{\em packet} & The received packet \\
+\hline
+{\em sender} & IP Address of the sender \\
+\hline
+{\em sender\+Port} & Port of the sender \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classServer_ac605522ab0d86f28f2e990dbd3f14939}\label{classServer_ac605522ab0d86f28f2e990dbd3f14939}} 
+\index{Server@{Server}!handleMissilePacket@{handleMissilePacket}}
+\index{handleMissilePacket@{handleMissilePacket}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{handleMissilePacket()}{handleMissilePacket()}}
+{\footnotesize\ttfamily void Server\+::handle\+Missile\+Packet (\begin{DoxyParamCaption}\item[{const sf\+::\+Ip\+Address \&}]{sender,  }\item[{unsigned short}]{sender\+Port,  }\item[{sf\+::\+Packet}]{packet }\end{DoxyParamCaption})}
+
+
+
+This is the method called when the server received a packet of type missile, It re create and re direct the packet to the clients (except the one who send it) 
+
+
+\begin{DoxyParams}{Parameters}
+{\em send} & An sf\+::\+Ip\+Address representing the ip address of the sender \\
+\hline
+{\em sender\+Port} & An unsigned short representing the port of the sender \\
+\hline
+{\em packet} & An sf\+::\+Packet containing the info about a missile \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classServer_adf1db4e12c437eebaed08b7cf2a25dc5}\label{classServer_adf1db4e12c437eebaed08b7cf2a25dc5}} 
+\index{Server@{Server}!handlePacket@{handlePacket}}
+\index{handlePacket@{handlePacket}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{handlePacket()}{handlePacket()}}
+{\footnotesize\ttfamily void Server\+::handle\+Packet (\begin{DoxyParamCaption}\item[{sf\+::\+Packet}]{packet,  }\item[{const sf\+::\+Ip\+Address \&}]{sender,  }\item[{unsigned short}]{sender\+Port }\end{DoxyParamCaption})}
+
+
+
+Handle the packets. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em packet} & Packet which will the contain the received message \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classServer_a3bd74b6245a10e994750999178991e63}\label{classServer_a3bd74b6245a10e994750999178991e63}} 
+\index{Server@{Server}!handlePlayerPacket@{handlePlayerPacket}}
+\index{handlePlayerPacket@{handlePlayerPacket}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{handlePlayerPacket()}{handlePlayerPacket()}}
+{\footnotesize\ttfamily void Server\+::handle\+Player\+Packet (\begin{DoxyParamCaption}\item[{const sf\+::\+Ip\+Address \&}]{sender,  }\item[{unsigned short}]{sender\+Port,  }\item[{sf\+::\+Packet}]{packet }\end{DoxyParamCaption})}
+
+
+
+This is the method called when the server received a packet of type player, It re create and re direct the packet to the clients (except the one who send it) 
+
+
+\begin{DoxyParams}{Parameters}
+{\em send} & An sf\+::\+Ip\+Address representing the ip address of the sender \\
+\hline
+{\em sender\+Port} & An unsigned short representing the port of the sender \\
+\hline
+{\em packet} & An sf\+::\+Packet containing the info about a player \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classServer_ad2f9bee7251037ee86bb33d91ead5c19}\label{classServer_ad2f9bee7251037ee86bb33d91ead5c19}} 
+\index{Server@{Server}!notifyPlayers@{notifyPlayers}}
+\index{notifyPlayers@{notifyPlayers}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{notifyPlayers()}{notifyPlayers()}}
+{\footnotesize\ttfamily void Server\+::notify\+Players (\begin{DoxyParamCaption}\item[{sf\+::\+Packet}]{packet }\end{DoxyParamCaption})}
+
+
+
+Notify all clients connected to the server. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em packet} & The packet to send to all clients \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classServer_a6605d8aa96e01099ce2a113adc3d489e}\label{classServer_a6605d8aa96e01099ce2a113adc3d489e}} 
+\index{Server@{Server}!notifyPlayersExcept@{notifyPlayersExcept}}
+\index{notifyPlayersExcept@{notifyPlayersExcept}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{notifyPlayersExcept()}{notifyPlayersExcept()}}
+{\footnotesize\ttfamily void Server\+::notify\+Players\+Except (\begin{DoxyParamCaption}\item[{sf\+::\+Packet}]{packet,  }\item[{const sf\+::\+Ip\+Address \&}]{sender,  }\item[{unsigned short}]{sender\+Port }\end{DoxyParamCaption})}
+
+
+
+It send a sf\+::\+Packet to all the clients except the one given in parameter. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em packet} & An sf\+::\+Packet containing the data to be send \\
+\hline
+{\em sender} & An sf\+::\+Ip\+Address containing the ip address of the client which will not received the packet \\
+\hline
+{\em sender\+Port} & An unsigned short representing the Port of the client which will not received the packet \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classServer_af2eed9ecddfdb71bffc38fc73ec29228}\label{classServer_af2eed9ecddfdb71bffc38fc73ec29228}} 
+\index{Server@{Server}!send@{send}}
+\index{send@{send}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{send()}{send()}}
+{\footnotesize\ttfamily void Server\+::send (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{message,  }\item[{const asio\+::ip\+::udp\+::endpoint \&}]{destination }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Send a message to a specific client using UDP. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em message} & The message to be send, must be in binary format \\
+\hline
+{\em destination} & The client who will receive the specified message \\
+\hline
+\end{DoxyParams}
+
+
+Implements \mbox{\hyperlink{classIServer_a6ff4b0736865c935909370d6a190b0e6}{IServer}}.
+
+\mbox{\Hypertarget{classServer_ab169ae0509df0c441ba88a74b81caabd}\label{classServer_ab169ae0509df0c441ba88a74b81caabd}} 
+\index{Server@{Server}!serializeData@{serializeData}}
+\index{serializeData@{serializeData}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{serializeData()}{serializeData()}}
+{\footnotesize\ttfamily std\+::string Server\+::serialize\+Data (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classCommunicationData}{Communication\+Data}} \&}]{data }\end{DoxyParamCaption})}
+
+
+
+Transform the given \mbox{\hyperlink{classCommunicationData}{Communication\+Data}} into formatted data able to be send and receive by the client. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em data} & The \mbox{\hyperlink{classCommunicationData}{Communication\+Data}} object that needs to be transformed \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classServer_a276398e378924bca5d667fac9d273054}\label{classServer_a276398e378924bca5d667fac9d273054}} 
+\index{Server@{Server}!setPacketHandler@{setPacketHandler}}
+\index{setPacketHandler@{setPacketHandler}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{setPacketHandler()}{setPacketHandler()}}
+{\footnotesize\ttfamily void Server\+::set\+Packet\+Handler (\begin{DoxyParamCaption}\item[{std\+::function$<$ void(const std\+::string \&, const asio\+::ip\+::udp\+::endpoint \&)$>$}]{handler }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Set a callback function for each packet receive, this way the server can handle correctly the data. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em handler} & The function to be call \\
+\hline
+\end{DoxyParams}
+
+
+Implements \mbox{\hyperlink{classIServer_a5ac92c46a68c980117b14ede5010982c}{IServer}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/include/\+Server/Server.\+hpp\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+RType\+Server/communication.\+cpp\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+RType\+Server/handler.\+cpp\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+RType\+Server/server.\+cpp\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+RType\+Server/session.\+cpp\end{DoxyCompactItemize}

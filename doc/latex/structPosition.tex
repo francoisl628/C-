@@ -1,0 +1,84 @@
+\hypertarget{structPosition}{}\doxysection{Position Struct Reference}
+\label{structPosition}\index{Position@{Position}}
+
+
+Component for storing the position of an entity in the game world. Inherits from the \mbox{\hyperlink{classIComponent}{IComponent}} interface.  
+
+
+
+
+{\ttfamily \#include $<$Components.\+hpp$>$}
+
+Inheritance diagram for Position\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{structPosition}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{structPosition_ab16e66a71993dcdbbaced25a39542882}\label{structPosition_ab16e66a71993dcdbbaced25a39542882}} 
+\mbox{\hyperlink{structPosition_ab16e66a71993dcdbbaced25a39542882}{Position}} ()=default
+\begin{DoxyCompactList}\small\item\em Default constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structPosition_ab8cea37259e0b6735633fb3305146374}{Position}} (float x, float y)
+\begin{DoxyCompactList}\small\item\em Constructor initializing \mbox{\hyperlink{structPosition}{Position}} with specific x and y coordinates. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{structPosition_a6ff560a87c0e90b401a6ce7deebe8980}{get\+Type}} () const override
+\begin{DoxyCompactList}\small\item\em Overridden method from \mbox{\hyperlink{classIComponent}{IComponent}} to get the component type. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{structPosition_af684446cbf0f6d53386686283da6dcc6}\label{structPosition_af684446cbf0f6d53386686283da6dcc6}} 
+float {\bfseries x}
+\item 
+\mbox{\Hypertarget{structPosition_a54a6182b5f7539295b32255808897d3f}\label{structPosition_a54a6182b5f7539295b32255808897d3f}} 
+float {\bfseries y}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Component for storing the position of an entity in the game world. Inherits from the \mbox{\hyperlink{classIComponent}{IComponent}} interface. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{structPosition_ab8cea37259e0b6735633fb3305146374}\label{structPosition_ab8cea37259e0b6735633fb3305146374}} 
+\index{Position@{Position}!Position@{Position}}
+\index{Position@{Position}!Position@{Position}}
+\doxysubsubsection{\texorpdfstring{Position()}{Position()}}
+{\footnotesize\ttfamily Position\+::\+Position (\begin{DoxyParamCaption}\item[{float}]{x,  }\item[{float}]{y }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor initializing \mbox{\hyperlink{structPosition}{Position}} with specific x and y coordinates. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em x} & The x-\/coordinate of the entity. \\
+\hline
+{\em y} & The y-\/coordinate of the entity. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{structPosition_a6ff560a87c0e90b401a6ce7deebe8980}\label{structPosition_a6ff560a87c0e90b401a6ce7deebe8980}} 
+\index{Position@{Position}!getType@{getType}}
+\index{getType@{getType}!Position@{Position}}
+\doxysubsubsection{\texorpdfstring{getType()}{getType()}}
+{\footnotesize\ttfamily std\+::string Position\+::get\+Type (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Overridden method from \mbox{\hyperlink{classIComponent}{IComponent}} to get the component type. 
+
+\begin{DoxyReturn}{Returns}
+String representing the \mbox{\hyperlink{structPosition}{Position}} component. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classIComponent_a524fa90a77b7a61b2aff989c2bbe9621}{IComponent}}.
+
+
+
+The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+ECSManager/Components.\+hpp\end{DoxyCompactItemize}

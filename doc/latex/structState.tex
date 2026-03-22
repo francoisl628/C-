@@ -1,0 +1,84 @@
+\hypertarget{structState}{}\doxysection{State Struct Reference}
+\label{structState}\index{State@{State}}
+
+
+Component representing the state of an entity. Inherits from the \mbox{\hyperlink{classIComponent}{IComponent}} interface.  
+
+
+
+
+{\ttfamily \#include $<$Components.\+hpp$>$}
+
+Inheritance diagram for State\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{structState}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{structState_a95aa2ca390f05627acf00149efd568c7}\label{structState_a95aa2ca390f05627acf00149efd568c7}} 
+\mbox{\hyperlink{structState_a95aa2ca390f05627acf00149efd568c7}{State}} ()=default
+\begin{DoxyCompactList}\small\item\em Default constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structState_abf03c778a3a0e02ce333344cdc0275c5}{State}} (State\+Type state, Explosion\+Type explosion\+Type)
+\begin{DoxyCompactList}\small\item\em Constructor initializing \mbox{\hyperlink{structState}{State}} with specific State\+Type and Explosion\+Type. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{structState_a82be7ea6034243d225cb6fc5f3c01ae1}{get\+Type}} () const override
+\begin{DoxyCompactList}\small\item\em Overridden method from \mbox{\hyperlink{classIComponent}{IComponent}} to get the component type. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{structState_aeb78c0ac46ab5977f084222486d00ceb}\label{structState_aeb78c0ac46ab5977f084222486d00ceb}} 
+State\+Type {\bfseries state}
+\item 
+\mbox{\Hypertarget{structState_a5482bc0082fa3550ad74d0b5a92a14ca}\label{structState_a5482bc0082fa3550ad74d0b5a92a14ca}} 
+Explosion\+Type {\bfseries explosion\+Type}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Component representing the state of an entity. Inherits from the \mbox{\hyperlink{classIComponent}{IComponent}} interface. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{structState_abf03c778a3a0e02ce333344cdc0275c5}\label{structState_abf03c778a3a0e02ce333344cdc0275c5}} 
+\index{State@{State}!State@{State}}
+\index{State@{State}!State@{State}}
+\doxysubsubsection{\texorpdfstring{State()}{State()}}
+{\footnotesize\ttfamily State\+::\+State (\begin{DoxyParamCaption}\item[{State\+Type}]{state,  }\item[{Explosion\+Type}]{explosion\+Type }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor initializing \mbox{\hyperlink{structState}{State}} with specific State\+Type and Explosion\+Type. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em state} & The state of the entity. \\
+\hline
+{\em explosion\+Type} & The type of explosion associated with the entity. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{structState_a82be7ea6034243d225cb6fc5f3c01ae1}\label{structState_a82be7ea6034243d225cb6fc5f3c01ae1}} 
+\index{State@{State}!getType@{getType}}
+\index{getType@{getType}!State@{State}}
+\doxysubsubsection{\texorpdfstring{getType()}{getType()}}
+{\footnotesize\ttfamily std\+::string State\+::get\+Type (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Overridden method from \mbox{\hyperlink{classIComponent}{IComponent}} to get the component type. 
+
+\begin{DoxyReturn}{Returns}
+String representing the \mbox{\hyperlink{structState}{State}} component. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classIComponent_a524fa90a77b7a61b2aff989c2bbe9621}{IComponent}}.
+
+
+
+The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+ECSManager/Components.\+hpp\end{DoxyCompactItemize}

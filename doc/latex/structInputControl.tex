@@ -1,0 +1,85 @@
+\hypertarget{structInputControl}{}\doxysection{Input\+Control Struct Reference}
+\label{structInputControl}\index{InputControl@{InputControl}}
+
+
+Component for handling input control. Inherits from the \mbox{\hyperlink{classIComponent}{IComponent}} interface.  
+
+
+
+
+{\ttfamily \#include $<$Components.\+hpp$>$}
+
+Inheritance diagram for Input\+Control\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{structInputControl}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{structInputControl_a5231df69de0e0b696c4675d728e2fa98}\label{structInputControl_a5231df69de0e0b696c4675d728e2fa98}} 
+\mbox{\hyperlink{structInputControl_a5231df69de0e0b696c4675d728e2fa98}{Input\+Control}} ()=default
+\begin{DoxyCompactList}\small\item\em Default constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structInputControl_a45faf34f14b301982881de8ce52b7c4c}{Input\+Control}} (std\+::vector$<$ sf\+::\+Event $>$ command)
+\begin{DoxyCompactList}\small\item\em Constructor to set the input commands. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{structInputControl_a7b895e4a4aaafbe43b234b48c4eb9b8c}{get\+Type}} () const override
+\begin{DoxyCompactList}\small\item\em Overridden method from \mbox{\hyperlink{classIComponent}{IComponent}} to get the component type. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{structInputControl_ae43dbf6e4a0100458c2f19b58e7d7385}\label{structInputControl_ae43dbf6e4a0100458c2f19b58e7d7385}} 
+std\+::vector$<$ sf\+::\+Event $>$ {\bfseries commands}
+\item 
+\mbox{\Hypertarget{structInputControl_ac0d39722d5e68fbdab9f4dee7efdeec5}\label{structInputControl_ac0d39722d5e68fbdab9f4dee7efdeec5}} 
+sf\+::\+Keyboard\+::\+Key {\bfseries last\+Key\+Pressed}
+\item 
+\mbox{\Hypertarget{structInputControl_af7947e4b8e588d1529a0585198179b87}\label{structInputControl_af7947e4b8e588d1529a0585198179b87}} 
+bool {\bfseries is\+Key\+Pressed} = false
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Component for handling input control. Inherits from the \mbox{\hyperlink{classIComponent}{IComponent}} interface. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{structInputControl_a45faf34f14b301982881de8ce52b7c4c}\label{structInputControl_a45faf34f14b301982881de8ce52b7c4c}} 
+\index{InputControl@{InputControl}!InputControl@{InputControl}}
+\index{InputControl@{InputControl}!InputControl@{InputControl}}
+\doxysubsubsection{\texorpdfstring{InputControl()}{InputControl()}}
+{\footnotesize\ttfamily Input\+Control\+::\+Input\+Control (\begin{DoxyParamCaption}\item[{std\+::vector$<$ sf\+::\+Event $>$}]{command }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor to set the input commands. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em command} & The list of input commands. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{structInputControl_a7b895e4a4aaafbe43b234b48c4eb9b8c}\label{structInputControl_a7b895e4a4aaafbe43b234b48c4eb9b8c}} 
+\index{InputControl@{InputControl}!getType@{getType}}
+\index{getType@{getType}!InputControl@{InputControl}}
+\doxysubsubsection{\texorpdfstring{getType()}{getType()}}
+{\footnotesize\ttfamily std\+::string Input\+Control\+::get\+Type (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Overridden method from \mbox{\hyperlink{classIComponent}{IComponent}} to get the component type. 
+
+\begin{DoxyReturn}{Returns}
+String representing the \mbox{\hyperlink{structInputControl}{Input\+Control}} component. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classIComponent_a524fa90a77b7a61b2aff989c2bbe9621}{IComponent}}.
+
+
+
+The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+ECSManager/Components.\+hpp\end{DoxyCompactItemize}

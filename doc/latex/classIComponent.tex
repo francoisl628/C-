@@ -1,0 +1,53 @@
+\hypertarget{classIComponent}{}\doxysection{IComponent Class Reference}
+\label{classIComponent}\index{IComponent@{IComponent}}
+
+
+Interface for components in the ECS system. All components should inherit from \mbox{\hyperlink{classIComponent}{IComponent}}.  
+
+
+
+
+{\ttfamily \#include $<$Components.\+hpp$>$}
+
+Inheritance diagram for IComponent\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=12.000000cm]{classIComponent}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classIComponent_ab1a616cdfb3812f3aabdb97666c71116}\label{classIComponent_ab1a616cdfb3812f3aabdb97666c71116}} 
+virtual \mbox{\hyperlink{classIComponent_ab1a616cdfb3812f3aabdb97666c71116}{$\sim$\+IComponent}} ()=default
+\begin{DoxyCompactList}\small\item\em Virtual destructor for safe polymorphic deletion. \end{DoxyCompactList}\item 
+virtual std\+::string \mbox{\hyperlink{classIComponent_a524fa90a77b7a61b2aff989c2bbe9621}{get\+Type}} () const =0
+\begin{DoxyCompactList}\small\item\em Pure virtual method to get the type of the component as a string. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Interface for components in the ECS system. All components should inherit from \mbox{\hyperlink{classIComponent}{IComponent}}. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classIComponent_a524fa90a77b7a61b2aff989c2bbe9621}\label{classIComponent_a524fa90a77b7a61b2aff989c2bbe9621}} 
+\index{IComponent@{IComponent}!getType@{getType}}
+\index{getType@{getType}!IComponent@{IComponent}}
+\doxysubsubsection{\texorpdfstring{getType()}{getType()}}
+{\footnotesize\ttfamily virtual std\+::string IComponent\+::get\+Type (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Pure virtual method to get the type of the component as a string. 
+
+\begin{DoxyReturn}{Returns}
+String representing the component\textquotesingle{}s type. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{structNetwork_a1b54d69ec677d9254268697630e22db9}{Network}}, \mbox{\hyperlink{structAudioState_a9889359462a2462efecbf74d9e634cd0}{Audio\+State}}, \mbox{\hyperlink{structAudio_ae0c3683323205877953dfb135c410b16}{Audio}}, \mbox{\hyperlink{structProjectile_aed7d23a467f3a39267f8969cb8c3c1e7}{Projectile}}, \mbox{\hyperlink{structAnimation_a371d02410656a5f4d1627d351e46d39b}{Animation}}, \mbox{\hyperlink{structAsteroidSpawn_ad8a3e45b24fc738d4a8915e5df9e1be9}{Asteroid\+Spawn}}, \mbox{\hyperlink{structEnnemySpawn_a0963863313c527b63e41c21352ee7337}{Ennemy\+Spawn}}, \mbox{\hyperlink{structDeltaTime_abdf8a5b9b7c03eeb430ac940ea3a1068}{Delta\+Time}}, \mbox{\hyperlink{structShipAnnex_aa3ff9536a7edd0e17b6d23cff84b7334}{Ship\+Annex}}, \mbox{\hyperlink{structInputControl_a7b895e4a4aaafbe43b234b48c4eb9b8c}{Input\+Control}}, \mbox{\hyperlink{structColliderSort_a19c0e63139cb76d5ef17ff8cc2f76fbf}{Collider\+Sort}}, \mbox{\hyperlink{structCollider_a3ae5dc341f67fa9c72c0da9c98721c66}{Collider}}, \mbox{\hyperlink{structRectangleShape_a9f3683cca50abd67bb42a798ecd5af9a}{Rectangle\+Shape}}, \mbox{\hyperlink{structSprite_a00829d28c1264f19ed3c8aea6d2e9693}{Sprite}}, \mbox{\hyperlink{structHealth_ad739cf0946eba7e251856afe4eb9fd6f}{Health}}, \mbox{\hyperlink{structVelocity_a3b8edc52d0b2e467c592ba676f5fec18}{Velocity}}, \mbox{\hyperlink{structPosition_a6ff560a87c0e90b401a6ce7deebe8980}{Position}}, \mbox{\hyperlink{structState_a82be7ea6034243d225cb6fc5f3c01ae1}{State}}, and \mbox{\hyperlink{structTypeTag_aa66141af39316823b208293a29a9d305}{Type\+Tag}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+ECSManager/Components.\+hpp\end{DoxyCompactItemize}

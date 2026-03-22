@@ -1,0 +1,79 @@
+\hypertarget{structHealth}{}\doxysection{Health Struct Reference}
+\label{structHealth}\index{Health@{Health}}
+
+
+Component for storing the health value of an entity in the game. Inherits from the \mbox{\hyperlink{classIComponent}{IComponent}} interface.  
+
+
+
+
+{\ttfamily \#include $<$Components.\+hpp$>$}
+
+Inheritance diagram for Health\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{structHealth}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{structHealth_aebf6f9660ebb7d9a418bb77e9796db0a}\label{structHealth_aebf6f9660ebb7d9a418bb77e9796db0a}} 
+\mbox{\hyperlink{structHealth_aebf6f9660ebb7d9a418bb77e9796db0a}{Health}} ()=default
+\begin{DoxyCompactList}\small\item\em Default constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structHealth_ad51cb6f496f1f8482e0d29e739298466}{Health}} (int value)
+\begin{DoxyCompactList}\small\item\em Constructor initializing \mbox{\hyperlink{structHealth}{Health}} with a specific health value. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{structHealth_ad739cf0946eba7e251856afe4eb9fd6f}{get\+Type}} () const override
+\begin{DoxyCompactList}\small\item\em Overridden method from \mbox{\hyperlink{classIComponent}{IComponent}} to get the component type. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{structHealth_a5d19494a27b51c2255a8164333ad1b6f}\label{structHealth_a5d19494a27b51c2255a8164333ad1b6f}} 
+int {\bfseries value}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Component for storing the health value of an entity in the game. Inherits from the \mbox{\hyperlink{classIComponent}{IComponent}} interface. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{structHealth_ad51cb6f496f1f8482e0d29e739298466}\label{structHealth_ad51cb6f496f1f8482e0d29e739298466}} 
+\index{Health@{Health}!Health@{Health}}
+\index{Health@{Health}!Health@{Health}}
+\doxysubsubsection{\texorpdfstring{Health()}{Health()}}
+{\footnotesize\ttfamily Health\+::\+Health (\begin{DoxyParamCaption}\item[{int}]{value }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor initializing \mbox{\hyperlink{structHealth}{Health}} with a specific health value. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em value} & The health value to set. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{structHealth_ad739cf0946eba7e251856afe4eb9fd6f}\label{structHealth_ad739cf0946eba7e251856afe4eb9fd6f}} 
+\index{Health@{Health}!getType@{getType}}
+\index{getType@{getType}!Health@{Health}}
+\doxysubsubsection{\texorpdfstring{getType()}{getType()}}
+{\footnotesize\ttfamily std\+::string Health\+::get\+Type (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Overridden method from \mbox{\hyperlink{classIComponent}{IComponent}} to get the component type. 
+
+\begin{DoxyReturn}{Returns}
+String representing the \mbox{\hyperlink{structHealth}{Health}} component. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classIComponent_a524fa90a77b7a61b2aff989c2bbe9621}{IComponent}}.
+
+
+
+The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+ECSManager/Components.\+hpp\end{DoxyCompactItemize}

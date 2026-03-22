@@ -1,0 +1,79 @@
+\hypertarget{structProjectile}{}\doxysection{Projectile Struct Reference}
+\label{structProjectile}\index{Projectile@{Projectile}}
+
+
+Component representing a projectile. Inherits from the \mbox{\hyperlink{classIComponent}{IComponent}} interface.  
+
+
+
+
+{\ttfamily \#include $<$Components.\+hpp$>$}
+
+Inheritance diagram for Projectile\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{structProjectile}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{structProjectile_af8b4c110af08163aeca99610e3906311}\label{structProjectile_af8b4c110af08163aeca99610e3906311}} 
+\mbox{\hyperlink{structProjectile_af8b4c110af08163aeca99610e3906311}{Projectile}} ()=default
+\begin{DoxyCompactList}\small\item\em Default constructor. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structProjectile_a2b429eb6823e645dee2babde169ddff4}{Projectile}} (int damage)
+\begin{DoxyCompactList}\small\item\em Constructor to initialize the projectile\textquotesingle{}s damage. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{structProjectile_aed7d23a467f3a39267f8969cb8c3c1e7}{get\+Type}} () const override
+\begin{DoxyCompactList}\small\item\em Overridden method from \mbox{\hyperlink{classIComponent}{IComponent}} to get the component type. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{structProjectile_a90f5793efb184c30d6c74544a6b91bb4}\label{structProjectile_a90f5793efb184c30d6c74544a6b91bb4}} 
+int {\bfseries damage}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Component representing a projectile. Inherits from the \mbox{\hyperlink{classIComponent}{IComponent}} interface. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{structProjectile_a2b429eb6823e645dee2babde169ddff4}\label{structProjectile_a2b429eb6823e645dee2babde169ddff4}} 
+\index{Projectile@{Projectile}!Projectile@{Projectile}}
+\index{Projectile@{Projectile}!Projectile@{Projectile}}
+\doxysubsubsection{\texorpdfstring{Projectile()}{Projectile()}}
+{\footnotesize\ttfamily Projectile\+::\+Projectile (\begin{DoxyParamCaption}\item[{int}]{damage }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor to initialize the projectile\textquotesingle{}s damage. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em damage} & Amount of damage this projectile deals. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{structProjectile_aed7d23a467f3a39267f8969cb8c3c1e7}\label{structProjectile_aed7d23a467f3a39267f8969cb8c3c1e7}} 
+\index{Projectile@{Projectile}!getType@{getType}}
+\index{getType@{getType}!Projectile@{Projectile}}
+\doxysubsubsection{\texorpdfstring{getType()}{getType()}}
+{\footnotesize\ttfamily std\+::string Projectile\+::get\+Type (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Overridden method from \mbox{\hyperlink{classIComponent}{IComponent}} to get the component type. 
+
+\begin{DoxyReturn}{Returns}
+String representing the \mbox{\hyperlink{structProjectile}{Projectile}} component. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classIComponent_a524fa90a77b7a61b2aff989c2bbe9621}{IComponent}}.
+
+
+
+The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+ECSManager/Components.\+hpp\end{DoxyCompactItemize}

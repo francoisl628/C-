@@ -1,0 +1,57 @@
+\hypertarget{classINetworkListener}{}\doxysection{INetwork\+Listener Class Reference}
+\label{classINetworkListener}\index{INetworkListener@{INetworkListener}}
+
+
+Interface for listening to network events related to entities.  
+
+
+
+
+{\ttfamily \#include $<$INetwork\+Listener.\+hpp$>$}
+
+Inheritance diagram for INetwork\+Listener\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{classINetworkListener}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual void \mbox{\hyperlink{classINetworkListener_a29b0fc1265ae975e3ab7578f94e78b0c}{on\+Entity\+Created}} (float x, float y)=0
+\begin{DoxyCompactList}\small\item\em Pure virtual method called when an entity is created. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classINetworkListener_a36652292809d2fb7f24e35a6ea56b3cd}\label{classINetworkListener_a36652292809d2fb7f24e35a6ea56b3cd}} 
+virtual void \mbox{\hyperlink{classINetworkListener_a36652292809d2fb7f24e35a6ea56b3cd}{on\+Entity\+Updated}} ()=0
+\begin{DoxyCompactList}\small\item\em Pure virtual method called when an entity is updated. To be completed with necessary parameters. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Interface for listening to network events related to entities. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classINetworkListener_a29b0fc1265ae975e3ab7578f94e78b0c}\label{classINetworkListener_a29b0fc1265ae975e3ab7578f94e78b0c}} 
+\index{INetworkListener@{INetworkListener}!onEntityCreated@{onEntityCreated}}
+\index{onEntityCreated@{onEntityCreated}!INetworkListener@{INetworkListener}}
+\doxysubsubsection{\texorpdfstring{onEntityCreated()}{onEntityCreated()}}
+{\footnotesize\ttfamily virtual void INetwork\+Listener\+::on\+Entity\+Created (\begin{DoxyParamCaption}\item[{float}]{x,  }\item[{float}]{y }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Pure virtual method called when an entity is created. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em x} & The x position of the created entity. \\
+\hline
+{\em y} & The y position of the created entity. \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \mbox{\hyperlink{classECSManager_a7b9323021a406750eaf435e42403e24f}{ECSManager}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+/home/alexandre/\+B-\/\+CPP-\/500-\/\+LIL-\/5-\/2-\/rtype-\/maxence.\+canler/src/\+RType\+Client/INetwork\+Listener.\+hpp\end{DoxyCompactItemize}

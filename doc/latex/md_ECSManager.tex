@@ -1,0 +1,106 @@
+The {\bfseries{\mbox{\hyperlink{classECSManager}{ECSManager}}}} system is a custom implementation of the {\bfseries{Entity Component System (ECS)}} architecture, specifically designed for the R-\/\+Type game. This system is at the heart of the game\textquotesingle{}s design and functionality, playing a key role in the management of gameplay elements.\hypertarget{md_ECSManager_autotoc_md28}{}\doxysection{Objectives of the ECSManager}\label{md_ECSManager_autotoc_md28}
+The \mbox{\hyperlink{classECSManager}{ECSManager}} was developed with the primary goal of maximizing modularity and efficiency in the management of game objects. This approach offers increased flexibility in defining the behaviors and characteristics of entities, which is crucial for the evolution and maintenance of the game.\hypertarget{md_ECSManager_autotoc_md29}{}\doxysection{Advantages of Using ECS}\label{md_ECSManager_autotoc_md29}
+The use of ECS in game development brings several benefits\+:
+\begin{DoxyItemize}
+\item {\bfseries{Modularity}}\+: Allows for flexible composition of entities.
+\item {\bfseries{Performance}}\+: Optimizes the processing of entities and their components.
+\item {\bfseries{Maintainability}}\+: Simplifies modifications and additions to the game system.
+\end{DoxyItemize}
+
+The \mbox{\hyperlink{classECSManager}{ECSManager}} represents a robust solution for efficiently structuring the complex elements of the R-\/\+Type game.\hypertarget{md_ECSManager_autotoc_md30}{}\doxysection{Key Concepts of ECS}\label{md_ECSManager_autotoc_md30}
+The Entity Component System (ECS) architecture in \mbox{\hyperlink{classECSManager}{ECSManager}} is based on three fundamental concepts\+:\hypertarget{md_ECSManager_autotoc_md31}{}\doxysubsection{Entities}\label{md_ECSManager_autotoc_md31}
+
+\begin{DoxyItemize}
+\item {\bfseries{Definition}}\+: Unique identifiers representing objects or actors in the game.
+\item {\bfseries{Role}}\+: Serve as containers for components.
+\end{DoxyItemize}\hypertarget{md_ECSManager_autotoc_md32}{}\doxysubsection{Components}\label{md_ECSManager_autotoc_md32}
+
+\begin{DoxyItemize}
+\item {\bfseries{Definition}}\+: Store data and states of entities (e.\+g., position, health).
+\item {\bfseries{Usage}}\+: Define the characteristics and behaviors of entities.
+\end{DoxyItemize}\hypertarget{md_ECSManager_autotoc_md33}{}\doxysubsection{Systems}\label{md_ECSManager_autotoc_md33}
+
+\begin{DoxyItemize}
+\item {\bfseries{Definition}}\+: Software routines that process sets of components.
+\item {\bfseries{Operation}}\+: Apply game logic to entities based on their components.
+\end{DoxyItemize}\hypertarget{md_ECSManager_autotoc_md34}{}\doxysubsubsection{Interaction in ECSManager}\label{md_ECSManager_autotoc_md34}
+
+\begin{DoxyItemize}
+\item {\bfseries{Entities}} are created and managed by \mbox{\hyperlink{classECSManager}{ECSManager}}.
+\item {\bfseries{Components}} are attached to entities to define their characteristics.
+\item {\bfseries{Systems}} interact with entities having specific components, facilitating a dynamic game update.
+\end{DoxyItemize}\hypertarget{md_ECSManager_autotoc_md35}{}\doxysection{Architecture of the ECSManager System}\label{md_ECSManager_autotoc_md35}
+The architecture of \mbox{\hyperlink{classECSManager}{ECSManager}} is designed to optimize the management of game elements within the Entity Component System model. This section provides an overview of the system\textquotesingle{}s overall structure, including key classes and modules.\hypertarget{md_ECSManager_autotoc_md36}{}\doxysubsection{System Structure}\label{md_ECSManager_autotoc_md36}
+
+\begin{DoxyItemize}
+\item {\bfseries{Entities}}\+: Represented by unique identifiers and serve as supports for various components.
+\item {\bfseries{Components}}\+: Various types of data attached to entities, defining their characteristics and behaviors.
+\item {\bfseries{Systems}}\+: Sets of logic operating on groups of entities and components.
+\end{DoxyItemize}\hypertarget{md_ECSManager_autotoc_md37}{}\doxysubsubsection{Diagrams and Visuals}\label{md_ECSManager_autotoc_md37}
+
+\begin{DoxyItemize}
+\item {\bfseries{Architecture Diagram}}\+: (Here, insert a link or an image of the \mbox{\hyperlink{classECSManager}{ECSManager}}\textquotesingle{}s architecture diagram)
+\item {\bfseries{Data Flow}}\+: Illustration showing how data flows between entities, components, and systems in \mbox{\hyperlink{classECSManager}{ECSManager}}.
+\end{DoxyItemize}
+
+This overview illustrates how \mbox{\hyperlink{classECSManager}{ECSManager}} integrates and coordinates the different elements of the ECS model for efficient and flexible game development.\hypertarget{md_ECSManager_autotoc_md38}{}\doxysection{Management of Entities in ECSManager}\label{md_ECSManager_autotoc_md38}
+\mbox{\hyperlink{classECSManager}{ECSManager}} provides robust management of entities, which are the fundamental elements in the ECS system. This section describes the processes of creation, management, and deletion of entities, as well as their manipulation within the system.\hypertarget{md_ECSManager_autotoc_md39}{}\doxysubsection{Creation and Management of Entities}\label{md_ECSManager_autotoc_md39}
+
+\begin{DoxyItemize}
+\item Entities are created as unique identifiers within \mbox{\hyperlink{classECSManager}{ECSManager}}.
+\item Each entity can be assigned various components that define its characteristics and behaviors.
+\end{DoxyItemize}\hypertarget{md_ECSManager_autotoc_md40}{}\doxysubsection{Deletion of Entities}\label{md_ECSManager_autotoc_md40}
+
+\begin{DoxyItemize}
+\item Entities can be deleted or deactivated from the system when they are no longer needed, thereby freeing up resources.
+\end{DoxyItemize}\hypertarget{md_ECSManager_autotoc_md41}{}\doxysubsection{Examples of Manipulation}\label{md_ECSManager_autotoc_md41}
+
+\begin{DoxyItemize}
+\item {\bfseries{Entity Creation}}\+: {\ttfamily \mbox{\hyperlink{classECSManager_ad85a55dde0db216ab1969043f11013fd}{ECSManager.\+create\+Entity()}}} to initialize a new entity.
+\item {\bfseries{Adding Components}}\+: Associating components with an entity to define its attributes.
+\item {\bfseries{Entity Deletion}}\+: {\ttfamily ECSManager.\+destroy\+Entity(entity\+Id)} to remove an entity from the game.
+\end{DoxyItemize}
+
+These operations illustrate the flexibility and power of \mbox{\hyperlink{classECSManager}{ECSManager}} in the dynamic management of game elements.\hypertarget{md_ECSManager_autotoc_md42}{}\doxysection{Component Management in ECSManager}\label{md_ECSManager_autotoc_md42}
+Component management is an integral part of \mbox{\hyperlink{classECSManager}{ECSManager}}, allowing for the definition of entities\textquotesingle{} characteristics and behaviors. This section explains how to create and use components within the system.\hypertarget{md_ECSManager_autotoc_md43}{}\doxysubsection{Creation and Use of Components}\label{md_ECSManager_autotoc_md43}
+
+\begin{DoxyItemize}
+\item Components are data structures attached to entities.
+\item They can include information such as position, speed, health, etc.
+\end{DoxyItemize}\hypertarget{md_ECSManager_autotoc_md44}{}\doxysubsection{Examples of Common Components}\label{md_ECSManager_autotoc_md44}
+
+\begin{DoxyItemize}
+\item {\bfseries{Position\+Component}}\+: Stores the entity\textquotesingle{}s position in the game.
+\item {\bfseries{Health\+Component}}\+: Contains the entity\textquotesingle{}s health information.
+\item {\bfseries{Render\+Component}}\+: Details for the graphical rendering of the entity.
+\end{DoxyItemize}
+
+Each entity can have multiple components attached, which are then processed by various systems to apply game logic.\hypertarget{md_ECSManager_autotoc_md45}{}\doxysection{System Management in ECSManager}\label{md_ECSManager_autotoc_md45}
+The management of systems in \mbox{\hyperlink{classECSManager}{ECSManager}} is crucial for applying game logic to entities through their components. This section explores the role of systems and their operation within the ECS framework.\hypertarget{md_ECSManager_autotoc_md46}{}\doxysubsection{Role of Systems}\label{md_ECSManager_autotoc_md46}
+
+\begin{DoxyItemize}
+\item Systems are routines that operate on sets of entities having specific components.
+\item They enable the implementation of game logic, such as movement, collision, and rendering.
+\end{DoxyItemize}\hypertarget{md_ECSManager_autotoc_md47}{}\doxysubsection{Examples of Implemented Systems}\label{md_ECSManager_autotoc_md47}
+
+\begin{DoxyItemize}
+\item {\bfseries{Movement System}}\+: Calculates and updates the positions of entities based on their speed components.
+\item {\bfseries{Rendering System}}\+: Manages the graphical display of entities based on their graphic components.
+\item {\bfseries{Collision System}}\+: Detects and manages interactions between entities in the game.
+\end{DoxyItemize}
+
+These systems illustrate how \mbox{\hyperlink{classECSManager}{ECSManager}} integrates game logic into the ECS architecture.\hypertarget{md_ECSManager_autotoc_md48}{}\doxysection{Conclusion}\label{md_ECSManager_autotoc_md48}
+This document has covered the fundamental principles and structure of \mbox{\hyperlink{classECSManager}{ECSManager}}, an Entity Component System designed for the R-\/\+Type game. We have explored the concepts of entities, components, and systems, as well as strategies for their management, debugging, and optimization.\hypertarget{md_ECSManager_autotoc_md49}{}\doxysubsection{Key Points}\label{md_ECSManager_autotoc_md49}
+
+\begin{DoxyItemize}
+\item {\bfseries{\mbox{\hyperlink{classECSManager}{ECSManager}}}} offers a flexible and efficient framework for game development.
+\item {\bfseries{Entities, components, and systems}} form the core of the ECS architecture.
+\item {\bfseries{Debugging and optimization}} are essential for maintaining the system\textquotesingle{}s efficiency.
+\end{DoxyItemize}\hypertarget{md_ECSManager_autotoc_md50}{}\doxysubsection{Future Perspectives}\label{md_ECSManager_autotoc_md50}
+
+\begin{DoxyItemize}
+\item Continue to develop and refine \mbox{\hyperlink{classECSManager}{ECSManager}} to enhance its features.
+\item Explore the integration of new technologies and methodologies to extend its capabilities.
+\end{DoxyItemize}
+
+\mbox{\hyperlink{classECSManager}{ECSManager}} is an evolving system, designed to adapt and grow with the needs of the R-\/\+Type project. 
